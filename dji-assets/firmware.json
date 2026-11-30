@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "devices": [
+    {
+      "id": "mini-5-pro",
+      "name": "DJI Mini 5 Pro",
+      "category": "Drone · Sub-250g",
+      "official_url": "https://www.dji.com/nl/downloads/products/mini-5-pro",
+      "status": "pending",
+      "last_attempt_at": null,
+      "last_success_at": null,
+      "releases": [
+        {
+          "version": "v01.00.0900",
+          "date": "2026-11-13",
+          "notes_ar": [
+            "إصلاح بعض المشكلات المعروفة.",
+            "تتطلب الميزات المضافة DJI Fly v1.21.18 أو إصدارًا أحدث.",
+            "تُعاد ضبط إعدادات الكاميرا بعد التحديث؛ راجعها في DJI Fly.",
+            "عند فشل التحديث، أعد تشغيل الطائرة وجهاز التحكم وتطبيق DJI Fly أو DJI Assistant 2 ثم حاول مجددًا."
+          ],
+          "notes_untranslated": [],
+          "source_url": "https://terra-1-g.djicdn.com/6189933d30024fc1b331bffe4fe41837/mini_5_pro/RN/20261113/DJI_Mini_5_Pro_Release_Notes_EN.pdf"
+        },
+        {
+          "version": "v01.00.0800",
+          "date": "2026-10-10",
+          "notes_ar": [
+            "إصلاح بعض المشكلات المعروفة.",
+            "تتطلب الميزات المضافة DJI Fly v1.21.12 أو إصدارًا أحدث.",
+            "تُعاد ضبط إعدادات الكاميرا بعد التحديث؛ راجعها في DJI Fly.",
+            "عند فشل التحديث، أعد تشغيل الطائرة وجهاز التحكم وتطبيق DJI Fly أو DJI Assistant 2 ثم حاول مجددًا."
+          ],
+          "notes_untranslated": [],
+          "source_url": "https://terra-1-g.djicdn.com/6189933d30024fc1b331bffe4fe41837/mini_5_pro/RN/20261113/DJI_Mini_5_Pro_Release_Notes_EN.pdf"
+        },
+        {
+          "version": "v01.00.0700",
+          "date": "2026-07-28",
+          "notes_ar": [
+            "إصلاح بعض المشكلات المعروفة.",
+            "تتطلب الميزات المضافة DJI Fly v1.21.4 أو إصدارًا أحدث.",
+            "تُعاد ضبط إعدادات الكاميرا بعد التحديث؛ راجعها في DJI Fly.",
+            "عند فشل التحديث، أعد تشغيل الطائرة وجهاز التحكم وتطبيق DJI Fly أو DJI Assistant 2 ثم حاول مجددًا."
+          ],
+          "notes_untranslated": [],
+          "source_url": "https://terra-1-g.djicdn.com/6189933d30024fc1b331bffe4fe41837/mini_5_pro/RN/20261113/DJI_Mini_5_Pro_Release_Notes_EN.pdf"
+        },
+        {
+          "version": "v01.00.0600",
+          "date": "2026-04-25",
+          "notes_ar": [
+            "إصلاح بعض المشكلات المعروفة.",
+            "تتطلب الميزات المضافة DJI Fly v1.21.0 أو إصدارًا أحدث.",
+            "تُعاد ضبط إعدادات الكاميرا بعد التحديث؛ راجعها في DJI Fly.",
+            "عند فشل التحديث، أعد تشغيل الطائرة وجهاز التحكم وتطبيق DJI Fly أو DJI Assistant 2 ثم حاول مجددًا."
+          ],
+          "notes_untranslated": [],
+          "source_url": "https://terra-1-g.djicdn.com/6189933d30024fc1b331bffe4fe41837/mini_5_pro/RN/20261113/DJI_Mini_5_Pro_Release_Notes_EN.pdf"
+        },
+        {
+          "version": "v01.00.0400",
+          "date": "2025-12-10",
+          "notes_ar": [
+            "إضافة دعم واقي المراوح.",
+            "تحسين آلية العودة التلقائية عند انخفاض البطارية.",
+            "إصلاح بعض المشكلات المعروفة.",
+            "تتطلب الميزات المضافة DJI Fly v1.19.4 أو إصدارًا أحدث.",
+            "تُعاد ضبط إعدادات الكاميرا بعد التحديث؛ راجعها في DJI Fly.",
+            "عند فشل التحديث، أعد تشغيل الطائرة وجهاز التحكم وتطبيق DJI Fly أو DJI Assistant 2 ثم حاول مجددًا."
+          ],
+          "notes_untranslated": [],
+          "source_url": "https://terra-1-g.djicdn.com/6189933d30024fc1b331bffe4fe41837/mini_5_pro/RN/20261113/DJI_Mini_5_Pro_Release_Notes_EN.pdf"
+        },
+        {
+          "version": "v01.00.0300",
+          "date": "2025-09-17",
+          "notes_ar": [
+            "إضافة MasterShots.",
+            "إضافة وضع تصوير الفيديو المقرب 48 مم.",
+            "إضافة مشاهد تتبع Standard وCycling وتحسين أداء ActiveTrack.",
+            "تحسين أداء الصور بدقة 50 ميجابكسل في الإضاءة المنخفضة.",
+            "تحسين سرعة واستقرار QuickTransfer وإتاحة تفعيله من زر الطائرة الجانبي.",
+            "إصلاح بعض المشكلات المعروفة.",
+            "تتطلب الميزات المضافة DJI Fly v1.18.0 أو إصدارًا أحدث.",
+            "تُعاد ضبط إعدادات الكاميرا بعد التحديث؛ راجعها في DJI Fly.",
+            "عند فشل التحديث، أعد تشغيل الطائرة وجهاز التحكم وتطبيق DJI Fly أو DJI Assistant 2 ثم حاول مجددًا."
+          ],
+          "notes_untranslated": [],
+          "source_url": "https://terra-1-g.djicdn.com/6189933d30024fc1b331bffe4fe41837/mini_5_pro/RN/20261113/DJI_Mini_5_Pro_Release_Notes_EN.pdf"
+        }
+      ],
+      "latest_detected_at": null
+    }
+  ]
+}

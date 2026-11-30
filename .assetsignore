@@ -1,3 +1,10 @@
 .git/
 .wrangler/
 node_modules/
+
+# DJI automation files are repository-only.
+.github/
+dji-assets/devices.json
+dji-assets/update.py
+dji-assets/requirements.txt
+dji-assets/__pycache__/

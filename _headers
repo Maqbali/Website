@@ -16,3 +16,11 @@
 # Central metadata: do not cache stale latest-release pointers.
 /tools/packages/latest.json
   Cache-Control: no-store, max-age=0
+
+# DJI: fetch current verified data, without altering other pages.
+/dji-assets/firmware.json
+  Cache-Control: no-store, max-age=0
+/dji-assets/app.js
+  Cache-Control: no-cache
+/dji-assets/style.css
+  Cache-Control: no-cache

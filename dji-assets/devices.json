@@ -1,0 +1,18 @@
+{
+  "devices": [
+    {
+      "id": "mini-5-pro",
+      "name": "DJI Mini 5 Pro",
+      "category": "Drone · Sub-250g",
+      "official_url": "https://www.dji.com/nl/downloads/products/mini-5-pro",
+      "discovery_urls": [
+        "https://www.dji.com/nl/downloads/products/mini-5-pro",
+        "https://www.dji.com/uk/downloads/products/mini-5-pro",
+        "https://www.dji.com/ae/downloads/products/mini-5-pro",
+        "https://www.dji.com/downloads/products/mini-5-pro",
+        "https://www.dji.com/global/mini-5-pro/downloads"
+      ],
+      "pdf_filename": "DJI_Mini_5_Pro_Release_Notes_EN.pdf"
+    }
+  ]
+}

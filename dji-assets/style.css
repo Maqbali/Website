@@ -1,0 +1,229 @@
+.site-legacy *, .site-legacy *::before, .site-legacy *::after { margin: 0; padding: 0; box-sizing: border-box; }
+.site-legacy {
+      min-height: 100vh; background: #f5f0e8;
+      font-family: "Cairo", sans-serif;
+      display: flex; flex-direction: column; align-items: center; padding-bottom: 4rem;
+    }
+.site-legacy::before {
+      content: ""; position: fixed; inset: 0;
+      background: radial-gradient(ellipse at 20% 20%, rgba(200,169,110,.07) 0%, transparent 50%),
+                  radial-gradient(ellipse at 80% 80%, rgba(200,169,110,.04) 0%, transparent 45%);
+      pointer-events: none;
+    }
+.site-legacy .nav {
+      width: 100%; padding: 14px 20px;
+      display: flex; align-items: center; justify-content: space-between;
+      background: rgba(245,240,232,0.92); backdrop-filter: blur(12px);
+      border-bottom: 0.5px solid rgba(200,169,110,0.2);
+      position: sticky; top: 0; z-index: 100;
+    }
+.site-legacy .nav-inner { width: 100%; max-width: 900px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; }
+.site-legacy .nav-title { font-size: 15px; font-weight: 700; color: #2a1f0a; }
+.site-legacy .nav-logo { font-size: 13px; font-weight: 700; color: #c8a96e; letter-spacing: 2px; text-decoration: none; }
+.site-legacy .container { width: 100%; max-width: 900px; padding: 24px 16px; }
+.site-legacy .info-banner {
+      background: rgba(200,169,110,0.08);
+      border: 0.5px solid rgba(200,169,110,0.25);
+      border-radius: 12px;
+      padding: 14px 18px;
+      margin-bottom: 1.5rem;
+      display: flex; align-items: flex-start; gap: 12px;
+      animation: fadeUp 0.5s ease both;
+    }
+.site-legacy .info-icon {
+      width: 32px; height: 32px; border-radius: 50%;
+      background: rgba(200,169,110,0.15); color: #c8a96e;
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+    }
+.site-legacy .info-icon svg { width: 16px; height: 16px; }
+.site-legacy .info-text { flex: 1; }
+.site-legacy .info-title { font-size: 12px; font-weight: 700; color: #2a1f0a; margin-bottom: 2px; }
+.site-legacy .info-desc { font-size: 11px; color: #888; line-height: 1.6; }
+@keyframes fadeUp { from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)} }
+.site-legacy .section-title { font-size: 12px; color: #c8a96e; font-weight: 700; letter-spacing: 1.5px; margin: 0 0 0.8rem 4px; }
+.site-legacy .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 14px; }
+.site-legacy .device-card {
+      background: #fff; border: 0.5px solid rgba(200,169,110,0.2);
+      border-radius: 16px; padding: 18px;
+      box-shadow: 0 4px 20px rgba(200,169,110,0.06);
+      transition: all 0.2s;
+      animation: fadeUp 0.5s ease both;
+      position: relative;
+    }
+.site-legacy .device-card:hover { border-color: rgba(200,169,110,0.4); }
+.site-legacy .device-header {
+      display: flex; align-items: center; gap: 12px;
+      padding-bottom: 14px; margin-bottom: 14px;
+      border-bottom: 0.5px solid rgba(200,169,110,0.12);
+    }
+.site-legacy .device-icon {
+      width: 48px; height: 48px; border-radius: 12px;
+      background: rgba(200,169,110,0.12);
+      color: #c8a96e;
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+    }
+.site-legacy .device-icon svg { width: 26px; height: 26px; }
+.site-legacy .device-title { flex: 1; }
+.site-legacy .device-name { font-size: 15px; font-weight: 700; color: #2a1f0a; }
+.site-legacy .device-category { font-size: 10px; color: #999; letter-spacing: 0.5px; margin-top: 2px; }
+.site-legacy .badge {
+      font-size: 9px; font-weight: 700; padding: 3px 9px;
+      border-radius: 20px; letter-spacing: 0.5px;
+    }
+.site-legacy .badge.update { background: rgba(76,175,80,0.12); color: #4caf50; border: 0.5px solid rgba(76,175,80,0.3); }
+.site-legacy .badge.latest { background: rgba(200,169,110,0.12); color: #c8a96e; border: 0.5px solid rgba(200,169,110,0.3); }
+.site-legacy .firmware-row {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 8px 0;
+      border-bottom: 0.5px solid rgba(200,169,110,0.08);
+    }
+.site-legacy .firmware-row:last-of-type { border-bottom: none; }
+.site-legacy .fw-info { display: flex; align-items: center; gap: 8px; }
+.site-legacy .fw-status {
+      width: 18px; height: 18px; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 10px; flex-shrink: 0;
+    }
+.site-legacy .fw-status.current { background: rgba(76,175,80,0.15); color: #4caf50; }
+.site-legacy .fw-status.old { background: rgba(150,150,150,0.15); color: #aaa; }
+.site-legacy .fw-version { font-size: 12px; font-weight: 600; color: #2a1f0a; direction: ltr; }
+.site-legacy .fw-version.old { color: #999; }
+.site-legacy .fw-date { font-size: 10px; color: #aaa; direction: ltr; }
+.site-legacy .label-row {
+      display: flex; align-items: center; justify-content: space-between;
+      font-size: 10px; color: #999; letter-spacing: 0.5px;
+      padding: 4px 0; margin-bottom: 4px;
+    }
+.site-legacy .install-info {
+      margin-top: 14px; padding: 10px 12px;
+      background: rgba(200,169,110,0.05);
+      border: 0.5px dashed rgba(200,169,110,0.3);
+      border-radius: 10px;
+      font-size: 11px; color: #888;
+      display: flex; align-items: flex-start; gap: 8px;
+    }
+.site-legacy .install-info svg { width: 14px; height: 14px; color: #c8a96e; flex-shrink: 0; margin-top: 1px; }
+.site-legacy .download-btn {
+      display: flex; align-items: center; justify-content: center; gap: 8px;
+      margin-top: 12px; padding: 10px 16px;
+      background: #c8a96e; color: #fff;
+      border: none; border-radius: 10px;
+      font-family: "Cairo", sans-serif; font-size: 12px; font-weight: 700;
+      text-decoration: none; cursor: pointer;
+      transition: background 0.2s;
+      width: 100%;
+    }
+.site-legacy .download-btn:hover { background: #a88a4e; }
+.site-legacy .download-btn svg { width: 14px; height: 14px; }
+.site-legacy .changelog-toggle {
+      margin-top: 10px; padding: 6px 0;
+      background: transparent; border: none;
+      font-family: "Cairo", sans-serif; font-size: 11px; font-weight: 600;
+      color: #c8a96e; cursor: pointer;
+      display: flex; align-items: center; gap: 4px;
+      transition: opacity 0.2s;
+    }
+.site-legacy .changelog-toggle:hover { opacity: 0.7; }
+.site-legacy .changelog-toggle svg { width: 12px; height: 12px; transition: transform 0.2s; }
+.site-legacy .changelog-toggle.open svg { transform: rotate(180deg); }
+.site-legacy .changelog {
+      display: none; margin-top: 8px; padding: 10px 12px;
+      background: #faf7f2; border-radius: 8px;
+      font-size: 11px; color: #666; line-height: 1.7;
+    }
+.site-legacy .changelog.open { display: block; animation: fadeUp 0.3s ease; }
+.site-legacy .changelog ul { margin: 6px 0 0 0; padding-right: 18px; }
+.site-legacy .changelog li { margin-bottom: 4px; }
+.site-legacy .footer {
+      margin-top: 2rem; text-align: center; font-size: 11px; color: #bbb;
+    }
+.site-legacy .footer a { color: #c8a96e; text-decoration: none; font-weight: 600; }
+@media  (max-width: 500px) {.site-legacy .grid { grid-template-columns: 1fr; }}
+
+/* Page-only colour bridge: the shared Core remains independent. */
+.site-legacy {
+ --bg:var(--site-bg);--bg-grad:var(--site-bg);--card:var(--site-panel);--card2:var(--site-gold-muted);
+ --surface:var(--site-panel);--surface-2:var(--site-gold-muted);
+ --text:var(--site-text);--text2:var(--site-text);--muted:var(--site-muted);--gold:var(--site-gold);
+ --gold-dark:var(--site-gold);--brand:var(--site-gold);--line:var(--site-border);--border:var(--site-border);
+ --border2:var(--site-border);--panel:var(--site-panel);--gold-muted:var(--site-gold-muted);
+ --shadow:0 4px 20px rgba(0,0,0,.05);
+ width:100%;min-width:0;min-height:0!important;padding:0!important;margin:0!important;
+ background:transparent!important;color:var(--site-text)!important;
+ font-family:'Cairo',Tahoma,Arial,sans-serif!important;
+ display:block!important;
+}
+.site-legacy::before{display:none!important}
+.site-main--legacy{max-width:1060px;padding-block:26px 48px;min-width:0;flex:1 0 auto}
+.site-legacy img{max-width:100%}
+.site-legacy button,.site-legacy input,.site-legacy textarea,.site-legacy select{font-family:inherit}
+.site-legacy .page,.site-legacy .container,.site-legacy .wrap{max-width:100%;}
+.site-legacy a{color:inherit;text-decoration:none}
+.site-legacy a:focus-visible,.site-legacy button:focus-visible{outline:2px solid var(--site-gold);outline-offset:3px}
+.site-legacy .footer,.site-legacy > footer{display:none}
+.site-legacy input,.site-legacy textarea,.site-legacy select{max-width:100%}
+.site-legacy .site-page-intro{display:none}
+@media(max-width:580px){.site-main--legacy{padding-block:18px 36px}}
+
+
+/* Colour refinements on legacy component surfaces */
+.site-legacy .card,.site-legacy .price-card,.site-legacy .oil-card,.site-legacy .stat-card,
+.site-legacy .device-card,.site-legacy .form-card,.site-legacy .info-card,.site-legacy .cve-card,
+.site-legacy .details-card,.site-legacy .ip-card,.site-legacy .summary-card,.site-legacy .modal-box,
+.site-legacy .filter-bar,.site-legacy .date-bar,.site-legacy .tool-card,
+.site-legacy .gauge,.site-legacy .stats .stat,.site-legacy .chart-wrap,
+.site-legacy .log-item,.site-legacy .map-card {background:var(--site-panel);border-color:var(--site-border);color:var(--site-text)}
+.site-legacy .card-head,.site-legacy .info-banner{color:var(--site-text)}
+.site-legacy .device-name,.site-legacy .info-title,.site-legacy .hero h1,.site-legacy .success h3 {color:var(--site-text)}
+.site-legacy .device-category,.site-legacy .info-desc,.site-legacy .hero p,.site-legacy .success p,.site-legacy .form-group label,.site-legacy .info-item-text p {color:var(--site-muted)}
+.site-legacy .changelog {background:var(--site-gold-muted);color:var(--site-text)}
+.site-legacy .info-icon,.site-legacy .device-icon,.site-legacy .success-icon {background:var(--site-gold-muted)}
+.site-legacy .form-group input,.site-legacy .form-group select,.site-legacy .form-group textarea,
+.site-legacy .search-input,.site-legacy textarea {background:var(--site-panel);border-color:var(--site-border);color:var(--site-text)}
+.site-legacy .form-title,.site-legacy .info-title,.site-legacy .section-title,.site-legacy .device-icon {color:var(--site-gold)}
+.site-legacy .download-btn,.site-legacy .submit-btn,.site-legacy .btn-primary{background:var(--site-gold);color:var(--site-bg)}
+.site-legacy .legacy-note {margin:25px 0 0;padding:13px 10px;text-align:center;color:var(--site-muted);font-size:12px;border-top:1px solid var(--site-border)}
+
+/* DJI page: status, firmware data and responsive history. */
+.site-legacy.legacy--dji {font-family:inherit!important}
+.site-legacy .dji-title {font-size:clamp(20px,4vw,27px);font-weight:700;color:var(--site-text);margin:0 0 6px}
+.site-legacy .dji-subtitle {color:var(--site-muted);font-size:13px;margin-bottom:18px;line-height:1.7}
+.site-legacy .dji-check {margin-bottom:20px;padding:14px 16px;border:1px solid var(--site-border);background:var(--site-panel);border-radius:12px;line-height:1.7}
+.site-legacy .dji-check-head {display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:7px}
+.site-legacy .dji-check-head strong {font-size:13px;color:var(--site-text)}
+.site-legacy .dji-status {font-size:11px;font-weight:700;color:var(--site-muted)}
+.site-legacy .dji-status[data-state="ok"] {color:var(--site-text)}
+.site-legacy .dji-status[data-state="error"] {color:var(--site-text);text-decoration:underline dotted}
+.site-legacy .dji-meta {font-size:12px;color:var(--site-muted);display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.site-legacy .dji-meta time {direction:ltr;unicode-bidi:isolate;color:var(--site-text)}
+.site-legacy .device-card {min-width:0}
+.site-legacy .device-name {overflow-wrap:anywhere}
+.site-legacy .device-category {direction:ltr;text-align:right}
+.site-legacy .grid {grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}
+.site-legacy .dji-latest {display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.site-legacy .dji-latest-label {font-size:12px;color:var(--site-muted)}
+.site-legacy .dji-latest-version {font-size:clamp(22px,4vw,30px);font-weight:700;color:var(--site-text);direction:ltr;unicode-bidi:isolate}
+.site-legacy .dji-date {font-size:12px;color:var(--site-text)}
+.site-legacy .dji-details {padding:12px;background:var(--site-gold-muted);border-radius:10px;margin:12px 0;color:var(--site-text);line-height:1.8;font-size:13px}
+.site-legacy .dji-details h3 {font-size:13px;margin:0 0 5px;font-weight:700}
+.site-legacy .dji-details ul {padding-inline-start:19px}
+.site-legacy .dji-details li+li {margin-top:5px}
+.site-legacy .dji-details [lang="en"] {text-align:left;overflow-wrap:anywhere}
+.site-legacy .dji-history {margin-top:13px;color:var(--site-text);font-size:13px}
+.site-legacy .dji-history summary {cursor:pointer;font-weight:700;padding:7px 0;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.site-legacy .dji-history summary::-webkit-details-marker {display:none}
+.site-legacy .dji-history summary::after {content:"";width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin-inline-end:3px;flex-shrink:0}
+.site-legacy .dji-history[open] summary::after {transform:rotate(225deg)}
+.site-legacy .dji-history summary:focus-visible {outline:2px solid var(--site-gold);outline-offset:3px}
+.site-legacy .fw-version.old,.site-legacy .fw-date {color:var(--site-muted);font-size:12px}
+.site-legacy .dji-notice {padding:14px;border:1px solid var(--site-border);border-radius:10px;color:var(--site-text);background:var(--site-panel);font-size:13px;line-height:1.7}
+.site-legacy .download-btn {font-family:inherit;min-height:42px;color:var(--site-bg);overflow-wrap:anywhere}
+.site-legacy .download-btn:hover {color:var(--site-bg)}
+.site-legacy .badge {white-space:nowrap;font-size:10px}
+.site-legacy .dji-original-label {font-size:11px;color:var(--site-muted);margin-top:7px}
+.site-legacy .dji-footnote {font-size:12px;color:var(--site-muted);line-height:1.7;margin-top:16px;text-align:center}
+@media(max-width:500px){.site-legacy .container{padding:12px 0}.site-legacy .device-card{padding:14px}.site-legacy .device-header{gap:9px;flex-wrap:wrap}.site-legacy .device-icon{width:40px;height:40px}}
+@media(prefers-reduced-motion:reduce){.site-legacy .device-card,.site-legacy .info-banner{animation:none;transition:none}}
+
