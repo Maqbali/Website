@@ -6,8 +6,8 @@
       "name": "DJI Mini 5 Pro",
       "category": "Drone · Sub-250g",
       "official_url": "https://www.dji.com/nl/downloads/products/mini-5-pro",
-      "status": "pending",
-      "last_attempt_at": null,
+      "status": "error",
+      "last_attempt_at": "2026-11-30T14:03:45Z",
       "last_success_at": null,
       "releases": [
         {
