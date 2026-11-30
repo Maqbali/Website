@@ -15,7 +15,9 @@ import json
 from pathlib import Path
 import re
 import sys
-from urllib.parse import urljoin, urlsplit, unquote
+import time
+from urllib.error import HTTPError, URLError
+from urllib.parse import urljoin, urlsplit, urlunsplit, unquote
 from urllib.request import Request, build_opener, HTTPRedirectHandler
 from pypdf import PdfReader
 
@@ -51,16 +53,48 @@ def now_utc():
 
 
 def official(url):
-    p = urlsplit(url)
-    h = (p.hostname or '').lower()
-    return p.scheme == 'https' and not p.username and not p.password and p.port in (None, 443) and (h == 'dji.com' or h.endswith('.dji.com') or h == 'djicdn.com' or h.endswith('.djicdn.com'))
+    try:
+        p = urlsplit(url)
+        h = (p.hostname or '').lower()
+        return p.scheme == 'https' and p.username is None and p.password is None and p.port in (None, 443) and (h == 'dji.com' or h.endswith('.dji.com') or h == 'djicdn.com' or h.endswith('.djicdn.com'))
+    except (ValueError, UnicodeError):
+        return False
+
+
+def log_url(url):
+    # Do not expose credentials, query tokens, or fragments in Actions logs.
+    try:
+        p = urlsplit(url)
+        host = p.hostname or '(no host)'
+        port = f':{p.port}' if p.port is not None else ''
+        return repr(f'{p.scheme}://{host}{port}{p.path[:250]}')
+    except (ValueError, UnicodeError):
+        return '(invalid URL)'
+
+
+def redirect_target(base, location):
+    target = urljoin(base, location)
+    p = urlsplit(target)
+    # Some regional redirects may emit HTTP links. Never request HTTP:
+    # upgrade only a credential-free, default-port official DJI URL to HTTPS.
+    if p.scheme == 'http' and p.username is None and p.password is None and p.port in (None, 80):
+        upgraded = urlunsplit(('https', p.hostname or '', p.path, p.query, ''))
+        if official(upgraded):
+            print(f'HTTPS upgrade: {log_url(target)} -> {log_url(upgraded)}', file=sys.stderr)
+            target = upgraded
+    if not official(target):
+        raise ValueError(f'Non-DJI redirect refused: {log_url(base)} -> {log_url(target)}')
+    return target
 
 
 class OfficialRedirect(HTTPRedirectHandler):
+    max_redirections = 5
+    max_repeats = 2
+
     def redirect_request(self, req, fp, code, msg, headers, newurl):
-        if not official(newurl):
-            raise ValueError('Non-DJI redirect refused')
-        return super().redirect_request(req, fp, code, msg, headers, newurl)
+        target = redirect_target(req.full_url, newurl)
+        print(f'Official redirect HTTP {code}: {log_url(req.full_url)} -> {log_url(target)}', file=sys.stderr)
+        return super().redirect_request(req, fp, code, msg, headers, target)
 
 
 OPENER = build_opener(OfficialRedirect())
@@ -68,15 +102,35 @@ OPENER = build_opener(OfficialRedirect())
 
 def get(url, maximum):
     if not official(url):
-        raise ValueError('Non-official URL refused')
-    req = Request(url, headers={'User-Agent':'Mozilla/5.0 (compatible; Maqbali-DJI-Release-Monitor/1.0)', 'Accept-Language':'en-US,en;q=0.9', 'Accept':'*/*'})
-    with OPENER.open(req, timeout=25) as response:
-        if not official(response.geturl()):
-            raise ValueError('Non-official response refused')
-        data = response.read(maximum + 1)
-        if len(data) > maximum:
-            raise ValueError('Source exceeds size limit')
-        return data, response.geturl()
+        raise ValueError(f'Non-official URL refused: {log_url(url)}')
+    # Retry only temporary transport/server problems; do not retry a rejected
+    # redirect, permanent HTTP error, or invalid response.
+    for attempt in range(2):
+        req = Request(url, headers={
+            'User-Agent': 'Mozilla/5.0 (compatible; Maqbali-DJI-Release-Monitor/1.1)',
+            'Accept-Language': 'en-US,en;q=0.9',
+            'Accept': 'application/pdf,*/*;q=0.8' if maximum == MAX_PDF else 'text/html,application/xhtml+xml,*/*;q=0.8',
+        })
+        try:
+            with OPENER.open(req, timeout=15) as response:
+                final = response.geturl()
+                if not official(final):
+                    raise ValueError(f'Non-official response refused: {log_url(final)}')
+                data = response.read(maximum + 1)
+                if len(data) > maximum:
+                    raise ValueError('Source exceeds size limit')
+                print(f'HTTP {response.status}: {log_url(final)} ({len(data)} bytes)', file=sys.stderr)
+                return data, final
+        except HTTPError as exc:
+            retryable = exc.code in (408, 429, 500, 502, 503, 504)
+            exc.close()
+            if attempt or not retryable:
+                raise ValueError(f'HTTP {exc.code} at {log_url(exc.url)}') from None
+        except (URLError, TimeoutError, ConnectionError) as exc:
+            if attempt:
+                raise
+        print(f'Temporary connection error; retrying once: {log_url(url)}', file=sys.stderr)
+        time.sleep(1)
 
 
 class Links(HTMLParser):
@@ -204,11 +258,12 @@ def retrieve(device):
             discovered = discover_links(raw.decode('utf-8', errors='replace'), final, device['pdf_filename'])
             if not discovered:
                 raise ValueError('No matching English release notes found')
+            print(f'{log_url(final)}: {len(discovered)} matching release-note link(s)', file=sys.stderr)
             urls.update(discovered)
         except Exception as exc:
             errors.append(f'{page}: {exc}')
     records = []
-    for url in sorted(urls, reverse=True)[:12]:
+    for url in sorted(urls, key=lambda u: (max(re.findall(r'(?<!\d)(20\d{6})(?!\d)', urlsplit(u).path), default=''), u), reverse=True)[:12]:
         try:
             data, final = get(url, MAX_PDF)
             records.extend(read_pdf(data, device, final))
