@@ -1,0 +1,48 @@
+name: DJI release information
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: dji-release-information
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install parser
+        run: python -m pip install -r dji-assets/requirements.txt
+      - name: Check official release notes
+        id: check
+        continue-on-error: true
+        run: python dji-assets/update.py
+      - name: Save check result
+        if: ${{ !cancelled() && (steps.check.outcome == 'success' || steps.check.outcome == 'failure') }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          git add -- dji-assets/firmware.json
+          if git diff --cached --quiet; then
+            echo 'No changes to publish.'
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'DJI: refresh release information'
+          git pull --rebase origin main
+          git push origin HEAD:main
+      - name: Flag a failed source check
+        if: ${{ !cancelled() && steps.check.outcome == 'failure' }}
+        run: exit 1
