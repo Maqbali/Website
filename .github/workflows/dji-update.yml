@@ -12,6 +12,10 @@ jobs:
   update:
     runs-on: ubuntu-latest
     timeout-minutes: 12
+    env:
+      ARGOS_MODEL_PROVIDER: OPENNMT
+      ARGOS_DEVICE_TYPE: cpu
+      ARGOS_CHUNK_TYPE: MINISBD
     steps:
       - name: Checkout main
         uses: actions/checkout@v4
@@ -24,6 +28,26 @@ jobs:
           python-version: '3.12'
       - name: Install parser
         run: python -m pip install -r dji-assets/requirements.txt
+      - name: Prepare local Arabic translation model
+        continue-on-error: true
+        timeout-minutes: 6
+        shell: bash
+        run: |
+          set -euo pipefail
+          python -m pip install 'argostranslate==1.11.0'
+          python - <<'PY'
+          import argostranslate.package as packages
+          import argostranslate.translate as translation
+          packages.update_package_index()
+          model = next(p for p in packages.get_available_packages() if p.from_code == 'en' and p.to_code == 'ar' and p.package_version == '1.0')
+          packages.install_from_path(model.download())
+          # Prepare the sentence splitter using non-DJI sample text.
+          result = translation.translate('This is a local translation test.', 'en', 'ar')
+          if not result or not any('\u0621' <= c <= '\u064a' for c in result):
+              raise RuntimeError('Local Arabic translation smoke test failed')
+          print('Local English-to-Arabic model prepared.')
+          PY
+          echo 'DJI_LOCAL_TRANSLATOR_READY=1' >> "$GITHUB_ENV"
       - name: Check official release notes
         id: check
         continue-on-error: true
