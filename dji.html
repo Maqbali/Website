@@ -33,37 +33,32 @@
   </div>
 </header>
 
-<main id="main-content" class="site-main site-main--legacy">
-<div class="site-legacy legacy--dji">
-
-
-<div class="container">
-<h1 class="dji-title">تحديثات DJI</h1>
-<p class="dji-subtitle">متابعة أحدث إصدارات أجهزة DJI تلقائيًا</p>
-<!-- INFO BANNER -->
-<div class="info-banner">
-<div class="info-icon">
-<svg fill="none" viewbox="0 0 24 24"><path d="M12 16v-4M12 8h.01M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"></path></svg>
-</div>
-<div class="info-text">
-<div class="info-title">صفحة متابعة فقط</div>
-<div class="info-desc">هذه الصفحة تعرض معلومات الإصدارات الرسمية فقط، دون الاتصال بالأجهزة أو تنزيل التحديثات أو تثبيتها.</div>
-</div>
-</div>
-<section class="dji-check" aria-label="حالة المتابعة التلقائية" aria-live="polite">
-  <div class="dji-check-head"><strong>المتابعة التلقائية — كل 6 ساعات</strong><span id="dji-status" class="dji-status" data-state="pending">جارٍ قراءة البيانات…</span></div>
-  <div class="dji-meta"><span>آخر تحقق ناجح</span><time id="dji-last-success">—</time></div>
-  <div class="dji-meta"><span>آخر محاولة تحقق</span><time id="dji-last-attempt">—</time></div>
-</section>
-<div class="section-title">◆ الأجهزة المتابعة</div>
-<div class="grid" id="device-grid" aria-live="polite"><p class="dji-notice">جارٍ قراءة معلومات الإصدارات…</p></div>
-<noscript><p class="dji-notice">يلزم تفعيل JavaScript لعرض معلومات الإصدارات.</p></noscript>
-<p class="dji-footnote">قد تتأخر المعلومات عن إصدار DJI الفعلي إذا تعذر التحقق من المصدر الرسمي.</p>
-
-</div>
-
-
-</div>
+<main id="main-content" class="site-main dji-main">
+  <div class="dji-page">
+    <section class="dji-intro" aria-labelledby="dji-title">
+      <div class="dji-kicker" lang="en" dir="ltr">DJI / UPDATE CENTER</div>
+      <h1 id="dji-title">تحديثات أجهزة <span dir="ltr">DJI</span></h1>
+      <p>أحدث الإصدارات الرسمية لأجهزتك، في مكان واحد.</p>
+    </section>
+    <section class="dji-check" aria-label="حالة المتابعة التلقائية" aria-live="polite">
+      <div class="dji-check-head">
+        <div class="dji-check-heading"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 7v5h-5M4 17v-5h5M5.5 9a7 7 0 0 1 12-3L20 12M4 12l2.5 6A7 7 0 0 0 18.5 15" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><strong>المتابعة التلقائية</strong><span class="dji-check-period">كل 6 ساعات</span></div>
+        <span id="dji-status" class="dji-status" data-state="pending">جارٍ قراءة البيانات…</span>
+      </div>
+      <div class="dji-check-times">
+        <div class="dji-meta"><span id="dji-success-label">آخر تحقق ناجح</span><time id="dji-last-success">—</time></div>
+        <div class="dji-meta"><span>التحقق التالي المتوقع</span><time id="dji-next-check">—</time></div>
+        <div class="dji-meta" id="dji-attempt-row" hidden><span>آخر محاولة تحقق</span><time id="dji-last-attempt">—</time></div>
+      </div>
+      <p class="dji-check-note" id="dji-check-note">المواعيد بتوقيت عُمان، وقد تتأخر الجدولة.</p>
+    </section>
+    <section aria-labelledby="dji-devices-title">
+      <div class="dji-section-head"><h2 id="dji-devices-title">الأجهزة المتابعة</h2><span id="dji-device-count"></span></div>
+      <div class="dji-grid" id="device-grid" aria-live="polite"><p class="dji-notice">جارٍ قراءة معلومات الإصدارات…</p></div>
+    </section>
+    <noscript><p class="dji-notice">يلزم تفعيل JavaScript لعرض معلومات الإصدارات.</p></noscript>
+    <p class="dji-footnote">للمتابعة فقط، دون تنزيل أو تثبيت التحديثات أو الاتصال بأجهزتك. قد تتأخر المعلومات عند تعذر التحقق من المصدر الرسمي.</p>
+  </div>
 </main>
 <footer class="site-footer" role="contentinfo">
   <span class="site-footer__credit">صمم <span class="site-footer__heart" aria-hidden="true">♥</span> <a href="https://www.maqbali.com/" lang="en" dir="ltr">Maqbali</a></span>

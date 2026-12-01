@@ -1,157 +1,30 @@
 (() => {
   'use strict';
-  const grid = document.getElementById('device-grid');
-  const status = document.getElementById('dji-status');
-  const success = document.getElementById('dji-last-success');
-  const attempt = document.getElementById('dji-last-attempt');
-  const interval = 6 * 60 * 60 * 1000;
-  const dataURL = '/dji-assets/firmware.json';
-  let lastData = null;
-  const labels = {pending:'بانتظار أول تحقق آلي',ok:'تم التحقق بنجاح',updated:'تم اكتشاف تحديث جديد',error:'تعذر التحقق — آخر بيانات موثوقة',stale:'تأخر التحقق — آخر بيانات موثوقة'};
-  const el = (tag, cls, text) => {
-    const n = document.createElement(tag);
-    if (cls) n.className = cls;
-    if (text !== undefined) n.textContent = text;
-    return n;
-  };
-  const append = (parent, ...children) => {parent.append(...children); return parent;};
-  const timestamp = (value) => {
-    if (!value) return NaN;
-    return Date.parse(value);
-  };
-  const formatter = new Intl.DateTimeFormat('ar-OM', {timeZone:'Asia/Muscat',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hour12:false});
-  const setTime = (node, value) => {
-    if (Number.isFinite(timestamp(value))) {
-      node.dateTime=value;
-      node.textContent=formatter.format(new Date(value))+' (عُمان)';
-    } else {
-      node.removeAttribute('datetime');
-      node.textContent='—';
-    }
-  };
-  function officialLink(value) {
-    try {
-      const u=new URL(value);
-      const host=u.hostname.toLowerCase();
-      return u.protocol==='https:' && !u.username && !u.password && (!u.port || u.port==='443') && (host==='dji.com'||host.endsWith('.dji.com')||host==='djicdn.com'||host.endsWith('.djicdn.com')) ? u.href : null;
-    } catch {return null;}
-  }
-  const versionKey = (v) => {
-    if (typeof v !== 'string' || !/^v?\d{1,3}\.\d{1,3}\.\d{1,6}$/i.test(v)) throw new Error('Invalid version');
-    return v.replace(/^v/i,'').split('.').map(Number);
-  };
-  function compare(a,b) {
-    const x=versionKey(a.version),y=versionKey(b.version);
-    for (let i=0;i<x.length;i++) if(x[i]!==y[i]) return y[i]-x[i];
-    return b.date.localeCompare(a.date);
-  }
-  function validate(data) {
-    if (data?.schema_version!==1 || !Array.isArray(data.devices)||!data.devices.length) throw new Error('Invalid data');
-    for (const device of data.devices) {
-      if (!device || typeof device.id!=='string'|| typeof device.name!=='string'||typeof device.category!=='string'||!Array.isArray(device.releases)||!labels[device.status]||!officialLink(device.official_url)) throw new Error('Invalid device');
-      const versions=new Set();
-      for (const r of device.releases) {
-        const k=versionKey(r.version).join('.');
-        if (versions.has(k) || !/^\d{4}-\d{2}-\d{2}$/.test(r.date)||!Number.isFinite(Date.parse(r.date))||!Array.isArray(r.notes_ar)||!Array.isArray(r.notes_untranslated)||![...r.notes_ar,...r.notes_untranslated].every(n=>typeof n==='string')||!officialLink(r.source_url)) throw new Error('Invalid release');
-        versions.add(k);
-      }
-      device.releases.sort(compare);
-    }
-    return data;
-  }
-  function state(device) {
-    if(device.status==='error') return 'error';
-    if(device.status==='pending'||!Number.isFinite(timestamp(device.last_success_at))) return 'pending';
-    // A late scheduled run must not be represented as an active connection.
-    if(Date.now()-timestamp(device.last_success_at)>interval+60*60*1000) return 'stale';
-    return device.status;
-  }
-  function icon() {
-    const ns='http://www.w3.org/2000/svg';
-    const s=document.createElementNS(ns,'svg');
-    s.setAttribute('viewBox','0 0 24 24'); s.setAttribute('fill','none'); s.setAttribute('aria-hidden','true');
-    const shapes=[['path',{d:'M2 7h4M18 7h4M2 17h4M18 17h4M7 2v4M18 7h4M18 17h4M17 2v4M7 18v4M17 18v4','stroke-linecap':'round'}],['rect',{x:'7',y:'7',width:'10',height:'10',rx:'2'}],['circle',{cx:'12',cy:'12',r:'2'}]];
-    for (const [tag,attrs] of shapes) {
-      const p=document.createElementNS(ns,tag);
-      for(const [k,v] of Object.entries(attrs)) p.setAttribute(k,v);
-      p.setAttribute('stroke','currentColor'); p.setAttribute('stroke-width','1.5'); s.append(p);
-    }
-    return append(el('div','device-icon'),s);
-  }
-  function releaseNotes(release) {
-    const wrap=el('div','dji-details');
-    wrap.append(el('h3','','تفاصيل التحديث'));
-    if(release.notes_ar.length) wrap.append(append(el('ul',''),...release.notes_ar.map(n=>el('li','',n))));
-    if(release.notes_untranslated.length) {
-      wrap.append(el('p','dji-original-label','نص المصدر الرسمي — لم تتوفر ترجمته العربية بعد:'));
-      const list=append(el('ul',''),...release.notes_untranslated.map(n=>el('li','',n)));
-      list.lang='en'; list.dir='ltr'; wrap.append(list);
-    }
-    if(!release.notes_ar.length&&!release.notes_untranslated.length) wrap.append(el('p','','لم تُنشر تفاصيل متاحة.'));
-    return wrap;
-  }
-  function renderDevice(d, open) {
-    const card=el('article','device-card'); card.dataset.device=d.id;
-    const head=append(el('div','device-header'),icon(),append(el('div','device-title'),el('h2','device-name',d.name),el('p','device-category',d.category)));
-    card.append(head);
-    const latest=d.releases[0];
-    if(!latest) {card.append(el('p','dji-notice','لا تتوفر بيانات موثوقة حتى الآن.'));return card;}
-    const s=state(d);
-    const badge=el('span','badge '+(s==='updated'?'update':'latest'),s==='updated'?'جديد':'آخر إصدار موثّق');
-    head.append(badge);
-    const version=el('bdi','dji-latest-version',latest.version);
-    card.append(append(el('div','dji-latest'),append(el('div',''),el('p','dji-latest-label','أحدث إصدار موثّق'),version)));
-    const date=el('time','fw-version',latest.date);date.dateTime=latest.date;
-    card.append(append(el('div','dji-meta'),el('span','dji-date','تاريخ الإصدار'),date));
-    if(s==='error'||s==='stale'||s==='pending') card.append(el('p','dji-original-label',labels[s]));
-    card.append(releaseNotes(latest));
-    if(d.releases.length>1) {
-      const history=el('details','dji-history');history.open=open;
-      history.append(el('summary','','سجل الإصدارات السابقة ('+(d.releases.length-1)+')'));
-      for(const r of d.releases.slice(1)) {
-        const date=el('time','fw-date',r.date); date.dateTime=r.date;
-        history.append(append(el('div','firmware-row'),append(el('div','fw-info'),el('span','fw-version old',r.version)),date));
-      }
-      card.append(history);
-    }
-    const link=el('a','download-btn','عرض المصدر الرسمي');
-    link.href=officialLink(d.official_url);link.target='_blank';link.rel='noopener noreferrer';
-    card.append(link);
-    return card;
-  }
-  function render(data) {
-    const oldOpen=new Map([...grid.querySelectorAll('[data-device]')].map(c=>[c.dataset.device,!!c.querySelector('details[open]')]));
-    const devices=data.devices;
-    const states=devices.map(state);
-    const global=states.includes('error')?'error':states.includes('stale')?'stale':states.includes('pending')?'pending':states.includes('updated')?'updated':'ok';
-    status.dataset.state=global;
-    status.textContent=labels[global];
-    // The earliest verified time is the most conservative for multiple devices.
-    const timeValues=(key)=>devices.map(d=>d[key]).filter(v=>Number.isFinite(timestamp(v))).sort((a,b)=>timestamp(a)-timestamp(b));
-    const successes=timeValues('last_success_at');const attempts=timeValues('last_attempt_at');
-    setTime(success,successes.length===devices.length?successes[0]:null);
-    setTime(attempt,attempts.at(-1)||null);
-    grid.replaceChildren(...devices.map(d=>renderDevice(d,oldOpen.get(d.id)||false)));
-  }
-  let loading=false;
-  async function load() {
-    if(loading)return;
-    loading=true;
-    try {
-      const response=await fetch(dataURL,{cache:'no-store',credentials:'same-origin'});
-      if(!response.ok)throw new Error('HTTP '+response.status);
-      const data=validate(await response.json());
-      lastData=data;render(data);
-    } catch(error) {
-      console.warn('DJI data unavailable:',error);
-      if(lastData)render(lastData);
-      else grid.replaceChildren(el('p','dji-notice','تعذر قراءة معلومات الإصدارات. يرجى إعادة المحاولة لاحقًا.'));
-      status.dataset.state='error';status.textContent='تعذر قراءة بيانات الموقع';
-    } finally {loading=false;}
-  }
-  load();
-  // Read updated JSON on returning to the page; the server checks DJI independently.
-  document.addEventListener('visibilitychange',()=>{if(!document.hidden)load();});
-  window.addEventListener('pageshow',event=>{if(event.persisted)load();});
-  setInterval(load,interval);
+  const $=id=>document.getElementById(id);
+  const grid=$('device-grid'), status=$('dji-status'), success=$('dji-last-success'), attempt=$('dji-last-attempt'), next=$('dji-next-check'), attemptRow=$('dji-attempt-row');
+  const interval=6*60*60*1000, grace=60*60*1000, offset=17*60*1000;
+  const dataURL='/dji-assets/firmware.json';
+  let lastData=null, loading=false, readError=false;
+  const labels={pending:'بانتظار أول تحقق',ok:'تم التحقق',updated:'تم اكتشاف تحديث',error:'تعذر التحقق',stale:'تأخر التحقق',partial:'تحقق غير مكتمل'};
+  const el=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n;};
+  const add=(parent,...children)=>{parent.append(...children);return parent;};
+  const stamp=value=>value?Date.parse(value):NaN;
+  const fmt=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Muscat',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23',numberingSystem:'latn'});
+  function setTime(node,value){if(Number.isFinite(stamp(value))){node.dateTime=value;node.textContent=fmt.format(new Date(value)).replace(', ',' · ');}else{node.removeAttribute('datetime');node.textContent='—';}}
+  function officialLink(value){try{const u=new URL(value),h=u.hostname.toLowerCase();return u.protocol==='https:'&&!u.username&&!u.password&&(!u.port||u.port==='443')&&(h==='dji.com'||h.endsWith('.dji.com')||h==='djicdn.com'||h.endsWith('.djicdn.com'))?u.href:null;}catch{return null;}}
+  const versionKey=v=>{if(typeof v!=='string'||!/^v?\d{1,3}(?:\.\d{1,6}){2,3}$/i.test(v))throw Error('Invalid version');return v.replace(/^v/i,'').split('.').map(Number);};
+  function compare(a,b){const x=versionKey(a.version),y=versionKey(b.version);for(let i=0;i<Math.max(x.length,y.length);i++){const diff=(y[i]??-1)-(x[i]??-1);if(diff)return diff;}return b.date.localeCompare(a.date);}
+  function validate(data){if(data?.schema_version!==1||!Array.isArray(data.devices)||!data.devices.length)throw Error('Invalid data');const ids=new Set();for(const d of data.devices){if(!d||typeof d.id!=='string'||ids.has(d.id)||typeof d.name!=='string'||typeof d.category!=='string'||!Array.isArray(d.releases)||!['pending','ok','updated','error'].includes(d.status)||!officialLink(d.official_url))throw Error('Invalid device');ids.add(d.id);const versions=new Set();for(const r of d.releases){const k=versionKey(r.version).join('.');if(versions.has(k)||!/^\d{4}-\d{2}-\d{2}$/.test(r.date)||!Number.isFinite(Date.parse(r.date))||!Array.isArray(r.notes_ar)||!Array.isArray(r.notes_untranslated)||![...r.notes_ar,...r.notes_untranslated].every(n=>typeof n==='string')||!officialLink(r.source_url))throw Error('Invalid release');versions.add(k);}d.releases.sort(compare);}return data;}
+  function state(d,now=Date.now()){if(d.status==='error')return 'error';if(d.status==='pending'||!Number.isFinite(stamp(d.last_success_at)))return 'pending';if(now-stamp(d.last_success_at)>interval+grace)return 'stale';return d.status;}
+  function nextSlot(now){return new Date((Math.floor((now-offset)/interval)+1)*interval+offset).toISOString();}
+  function svg(paths){const ns='http://www.w3.org/2000/svg',s=document.createElementNS(ns,'svg');s.setAttribute('viewBox','0 0 24 24');s.setAttribute('fill','none');s.setAttribute('aria-hidden','true');for(const path of paths){const p=document.createElementNS(ns,'path');p.setAttribute('d',path);p.setAttribute('stroke','currentColor');p.setAttribute('stroke-width','1.55');p.setAttribute('stroke-linecap','round');p.setAttribute('stroke-linejoin','round');s.append(p);}return s;}
+  function deviceIcon(d){let paths=['M5 8h14v8H5z','M9 12h6'];if(d.id==='mini-5-pro')paths=['M9 9h6v6H9zM9 9 5 5M15 9l4-4M9 15l-4 4M15 15l4 4','M2 5h6M16 5h6M2 19h6M16 19h6','M10 15v2h4v-2'];if(d.id==='osmo-pocket-4')paths=['M9 9h6v12H9zM10 9V6h4v3','M8 3h8v5H8z','M11 5.5h2','M11 12h2M12 17v.2'];return add(el('div','dji-device-icon'),svg(paths));}
+  function statusNode(s){const n=el('span','dji-status',labels[s]);n.dataset.state=s;return n;}
+  function details(title,content,open,key){const d=el('details',key==='notes'?'dji-details':'dji-history');d.dataset.section=key;d.open=open;return add(d,el('summary','',title),content);}
+  function releaseNotes(r){const wrap=el('div','dji-notes');if(r.notes_ar.length)wrap.append(add(el('ul'),...r.notes_ar.map(n=>el('li','',n))));if(r.notes_untranslated.length){wrap.append(el('p','dji-original-label','نص المصدر الرسمي — لم تتوفر ترجمته العربية بعد:'));const list=add(el('ul'),...r.notes_untranslated.map(n=>el('li','',n)));list.lang='en';list.dir='ltr';wrap.append(list);}if(!r.notes_ar.length&&!r.notes_untranslated.length)wrap.append(el('p','','لم تُنشر تفاصيل متاحة.'));return wrap;}
+  function source(d){const a=add(el('a','dji-source','عرض المصدر الرسمي'),svg(['M13 4h7v7M20 4l-9 9','M19 13v6H5V5h6']));a.href=officialLink(d.official_url);a.target='_blank';a.rel='noopener noreferrer';return a;}
+  function deviceCard(d,opened,now){const card=el('article','dji-device');card.dataset.device=d.id;const name=el('h3','dji-device-name',d.name);name.lang='en';const category=d.id==='mini-5-pro'?'الطائرات بدون طيار':d.category;card.append(add(el('div','dji-device-head'),deviceIcon(d),add(el('div','dji-device-identity'),name,el('p','dji-device-category',category))));const s=state(d,now);const line=add(el('div','dji-device-status'),statusNode(s));if(Number.isFinite(stamp(d.last_success_at))){const t=el('time');setTime(t,d.last_success_at);t.title='آخر تحقق ناجح لهذا الجهاز — توقيت عُمان';line.append(t);}card.append(line);const r=d.releases[0];if(!r){card.append(el('p','dji-notice','لا تتوفر بيانات إصدار موثوقة بعد. ستظهر هنا بعد نجاح التحقق من المصدر الرسمي.'),source(d));return card;}const v=el('bdi','dji-version',r.version),t=el('time','dji-release-date',r.date);t.dateTime=r.date;card.append(add(el('div','dji-version-panel'),add(el('div'),el('span','dji-version-label',s==='ok'||s==='updated'?'أحدث إصدار موثّق':'آخر إصدار موثّق محفوظ'),v),add(el('div'),el('span','dji-version-label','تاريخ الإصدار'),t)));card.append(details('تفاصيل التحديث',releaseNotes(r),opened?.notes??false,'notes'));if(d.releases.length>1){const ul=el('ul','dji-history-list');for(const r of d.releases.slice(1)){const date=el('time','',r.date);date.dateTime=r.date;ul.append(add(el('li','dji-history-row'),el('bdi','',r.version),date));}card.append(details('سجل الإصدارات ('+(d.releases.length-1)+')',ul,opened?.history??false,'history'));}card.append(source(d));return card;}
+  function render(data){const now=Date.now(),opened=new Map([...grid.querySelectorAll('[data-device]')].map(c=>[c.dataset.device,Object.fromEntries([...c.querySelectorAll('details')].map(d=>[d.dataset.section,d.open]))]));const devices=data.devices,states=devices.map(d=>state(d,now)),healthy=states.filter(s=>s==='ok'||s==='updated').length;const global=healthy===devices.length?(states.includes('updated')?'updated':'ok'):healthy>0?'partial':states.includes('error')?'error':states.includes('stale')?'stale':'pending';status.dataset.state=readError?'error':global;status.textContent=readError?'تعذر قراءة بيانات الموقع':global==='partial'?`تم التحقق من ${healthy} من ${devices.length}`:labels[global];const times=key=>devices.map(d=>d[key]).filter(v=>Number.isFinite(stamp(v))).sort((a,b)=>stamp(a)-stamp(b));const successes=times('last_success_at'),attempts=times('last_attempt_at');$('dji-success-label').textContent=successes.length===devices.length?'آخر تحقق ناجح لجميع الأجهزة':'آخر تحقق ناجح متوفر';const successValue=successes.length===devices.length?successes[0]:successes.at(-1)||null;setTime(success,successValue);setTime(attempt,attempts.at(-1)||null);setTime(next,nextSlot(now));attemptRow.hidden=!attempts.length||(!states.includes('error')&&attempts.at(-1)===successValue);$('dji-check-note').textContent=readError?'تعذر قراءة أحدث بيانات الموقع؛ تُعرض آخر بيانات محفوظة.':global==='stale'||states.includes('stale')?'تجاوز موعد التحقق؛ تُعرض آخر بيانات موثوقة. المواعيد بتوقيت عُمان.':global==='error'||global==='partial'?'قد لا تكون بيانات جميع الأجهزة حديثة. المواعيد بتوقيت عُمان.':'المواعيد بتوقيت عُمان، وقد تتأخر الجدولة.';$('dji-device-count').textContent=devices.length===2?'جهازان':`${devices.length} جهاز`;grid.replaceChildren(...devices.map(d=>deviceCard(d,opened.get(d.id),now)));}
+  async function load(){if(loading)return;loading=true;try{const response=await fetch(dataURL,{cache:'no-store',credentials:'same-origin'});if(!response.ok)throw Error('HTTP '+response.status);const data=validate(await response.json());lastData=data;readError=false;render(data);}catch(error){readError=true;console.warn('DJI data unavailable:',error);if(lastData)render(lastData);else{grid.replaceChildren(el('p','dji-notice','تعذر قراءة معلومات الإصدارات. يرجى إعادة المحاولة لاحقًا.'));status.dataset.state='error';status.textContent='تعذر قراءة بيانات الموقع';$('dji-check-note').textContent='لم يتم التحقق من البيانات.';}}finally{loading=false;}}
+  load();document.addEventListener('visibilitychange',()=>{if(!document.hidden)load();});window.addEventListener('pageshow',e=>{if(e.persisted)load();});setInterval(load,interval);
 })();

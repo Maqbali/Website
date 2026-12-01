@@ -7,6 +7,7 @@ stored or served. Unknown text is retained, clearly labelled untranslated.
 from __future__ import annotations
 import argparse
 import copy
+from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timezone
 from html import unescape
 from html.parser import HTMLParser
@@ -22,9 +23,10 @@ from urllib.request import Request, build_opener, HTTPRedirectHandler
 from pypdf import PdfReader
 
 ROOT = Path(__file__).resolve().parent
-VERSION = re.compile(r'v?\d{1,3}\.\d{1,3}\.\d{1,6}', re.I)
+VERSION = re.compile(r'v?\d{1,3}(?:\.\d{1,6}){2,3}', re.I)
 DATE = re.compile(r'Date\s*[:：]\s*(\d{4})[.\-/](\d{1,2})[.\-/](\d{1,2})', re.I)
 AIRCRAFT = re.compile(r'Aircraft\s+Firmware\s*[:：]\s*(v?\d{1,3}\.\d{1,3}\.\d{1,6})', re.I)
+CAMERA = re.compile(r'(?m)^\s*Firmware\s+Version\s*[:：]\s*(v?\d{1,3}(?:\.\d{1,6}){3})(?![\d.])', re.I)
 WHAT_NEW = re.compile(r'What[’\'‘`]?s\s+New\s*[?:：]?', re.I)
 NOTES = re.compile(r'(?m)^\s*Notes\s*[:：]?', re.I)
 URL_PATTERN = re.compile(r'(?:https?:)?//[^\s<>"\'`\\,;]+?\.pdf(?:\?[^\s<>"\'`\\,;]*)?', re.I)
@@ -34,6 +36,9 @@ MAX_PDF = 8 * 1024 * 1024
 
 TRANSLATIONS = {
     'fixed some known issues': 'إصلاح بعض المشكلات المعروفة.',
+    'improved zoom smoothness for more natural zooming effects when recording videos': 'تحسين سلاسة التقريب أثناء تسجيل الفيديو.',
+    'improved the image quality in video mode for backlit scenes': 'تحسين جودة الفيديو في المشاهد ذات الإضاءة الخلفية.',
+    'optimized the interactive interface layout for improved user experience': 'تحسين ترتيب الواجهة لتسهيل الاستخدام.',
     'fixed known issues': 'إصلاح بعض المشكلات المعروفة.',
     'added support for the propeller guard': 'إضافة دعم واقي المراوح.',
     'optimized the low battery rth strategy': 'تحسين آلية العودة التلقائية عند انخفاض البطارية.',
@@ -143,7 +148,7 @@ class Links(HTMLParser):
                 self.urls.append(value)
 
 
-def discover_links(html, page_url, filename):
+def discover_links(html, page_url, filename, filename_pattern=None):
     # Covers normal anchors and PDF URLs inside the page's serialized JSON.
     html = unescape(html).replace('\\/', '/').replace('\\u002F', '/').replace('\\u002f', '/').replace('\\u0026','&').replace('\\u003A', ':').replace('\\u003a', ':')
     parser = Links()
@@ -153,7 +158,8 @@ def discover_links(html, page_url, filename):
         try:
             url = urljoin(page_url, raw.strip())
             path = unquote(urlsplit(url).path)
-            if official(url) and path.rsplit('/', 1)[-1].casefold() == filename.casefold():
+            basename = path.rsplit('/', 1)[-1]
+            if official(url) and (basename.casefold() == filename.casefold() or (filename_pattern and re.fullmatch(filename_pattern, basename, re.I))):
                 candidates.add(url)
         except (ValueError, UnicodeError):
             continue
@@ -172,7 +178,7 @@ def version_key(value):
 def bullet_items(body):
     body = body.replace('\u00ad','').strip()
     # PDF footers may be emitted before or after the actual page body.
-    body = re.split(r'(?im)^\s*(?:https?://|Copyright\s*©|DJI\s+Mini\s+5\s+Pro\s+Release\s+Notes)', body, maxsplit=1)[0]
+    body = re.split(r'(?im)^\s*(?:https?://|Copyright\s*©|DJI\s+(?:Mini\s+5\s+Pro|Osmo\s+Pocket\s+4)\s+Release\s+Notes)', body, maxsplit=1)[0]
     chunks = BULLET.split(body)
     return [' '.join(chunk.split()) for chunk in chunks if chunk.strip() and not chunk.strip().isdigit()]
 
@@ -199,12 +205,13 @@ def parse_pages(pages, device, source_url):
     if not pages or len(pages) > 100:
         raise ValueError('Unexpected PDF page count')
     name_pattern = re.compile(r'\s+'.join(re.escape(w) for w in device['name'].split()) + r'\s+Release\s+Notes', re.I)
+    version_pattern = CAMERA if device.get('version_field') == 'camera' else AIRCRAFT
     if not name_pattern.search(pages[0]):
         raise ValueError('Wrong model or document title')
     entries = []
     for index, page in enumerate(pages):
         d = DATE.search(page)
-        v = AIRCRAFT.search(page)
+        v = version_pattern.search(page)
         if not d and not v:
             # Permit continuation pages only after an identifiable release.
             if index == 0 or WHAT_NEW.search(page):
@@ -255,7 +262,7 @@ def retrieve(device):
     for page in device['discovery_urls']:
         try:
             raw, final = get(page, MAX_HTML)
-            discovered = discover_links(raw.decode('utf-8', errors='replace'), final, device['pdf_filename'])
+            discovered = discover_links(raw.decode('utf-8', errors='replace'), final, device['pdf_filename'], device.get('pdf_filename_pattern'))
             if not discovered:
                 raise ValueError('No matching English release notes found')
             print(f'{log_url(final)}: {len(discovered)} matching release-note link(s)', file=sys.stderr)
@@ -304,7 +311,8 @@ def check_device(old, device, fetcher=retrieve, timestamp=None):
             if k in combined and combined[k]['date'] != r['date']:
                 raise ValueError('Existing version has a conflicting date')
             combined[k] = r
-        new = prev_latest is None or latest > prev_latest
+        # First successful scan establishes a baseline, not a newly released update.
+        new = prev_latest is not None and latest > prev_latest
         result.update(status='updated' if new else 'ok',last_success_at=stamp,releases=[combined[k] for k in sorted(combined,reverse=True)])
         if new:
             result['latest_detected_at']=stamp
@@ -324,7 +332,10 @@ def main():
     if data.get('schema_version') != 1:
         raise ValueError('Unexpected data schema')
     old={d['id']:d for d in data['devices']}
-    updated=[check_device(old.get(d['id'],{'releases':[],'last_success_at':None,'latest_detected_at':None}),d) for d in config['devices']]
+    def run_device(d):
+        return check_device(old.get(d['id'],{'releases':[],'last_success_at':None,'latest_detected_at':None}),d)
+    with ThreadPoolExecutor(max_workers=min(2, max(1, len(config['devices'])))) as executor:
+        updated=list(executor.map(run_device, config['devices']))
     new_data={'schema_version':1,'devices':updated}
     if not args.dry_run:
         temp=data_path.with_suffix('.json.tmp')

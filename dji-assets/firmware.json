@@ -6,9 +6,9 @@
       "name": "DJI Mini 5 Pro",
       "category": "Drone · Sub-250g",
       "official_url": "https://www.dji.com/nl/downloads/products/mini-5-pro",
-      "status": "error",
-      "last_attempt_at": "2026-11-30T14:03:45Z",
-      "last_success_at": null,
+      "status": "ok",
+      "last_attempt_at": "2026-11-30T18:42:20Z",
+      "last_success_at": "2026-11-30T18:42:20Z",
       "releases": [
         {
           "version": "v01.00.0900",
@@ -80,7 +80,8 @@
             "إضافة وضع تصوير الفيديو المقرب 48 مم.",
             "إضافة مشاهد تتبع Standard وCycling وتحسين أداء ActiveTrack.",
             "تحسين أداء الصور بدقة 50 ميجابكسل في الإضاءة المنخفضة.",
-            "تحسين سرعة واستقرار QuickTransfer وإتاحة تفعيله من زر الطائرة الجانبي.",
+            "تحسين سرعة واستقرار QuickTransfer.",
+            "إتاحة تفعيل QuickTransfer من زر الطائرة الجانبي.",
             "إصلاح بعض المشكلات المعروفة.",
             "تتطلب الميزات المضافة DJI Fly v1.18.0 أو إصدارًا أحدث.",
             "تُعاد ضبط إعدادات الكاميرا بعد التحديث؛ راجعها في DJI Fly.",
@@ -90,6 +91,17 @@
           "source_url": "https://terra-1-g.djicdn.com/6189933d30024fc1b331bffe4fe41837/mini_5_pro/RN/20261113/DJI_Mini_5_Pro_Release_Notes_EN.pdf"
         }
       ],
+      "latest_detected_at": null
+    },
+    {
+      "id": "osmo-pocket-4",
+      "name": "DJI Osmo Pocket 4",
+      "category": "كاميرا تصوير محمولة",
+      "official_url": "https://www.dji.com/osmo-pocket-4/downloads",
+      "status": "pending",
+      "last_attempt_at": null,
+      "last_success_at": null,
+      "releases": [],
       "latest_detected_at": null
     }
   ]

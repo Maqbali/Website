@@ -18,6 +18,25 @@
         "https://www.dji.com/global/mini-5-pro/downloads"
       ],
       "pdf_filename": "DJI_Mini_5_Pro_Release_Notes_EN.pdf"
+    },
+    {
+      "id": "osmo-pocket-4",
+      "name": "DJI Osmo Pocket 4",
+      "category": "كاميرا تصوير محمولة",
+      "official_url": "https://www.dji.com/osmo-pocket-4/downloads",
+      "discovery_urls": [
+        "https://www.dji.com/de/osmo-pocket-4/downloads?set_region=DE",
+        "https://www.dji.com/se/osmo-pocket-4/downloads?set_region=SE",
+        "https://www.dji.com/no/osmo-pocket-4/downloads?set_region=NO",
+        "https://www.dji.com/ca/downloads/products/osmo-pocket-4?set_region=CA",
+        "https://www.dji.com/nl/downloads/products/osmo-pocket-4?set_region=NL",
+        "https://www.dji.com/ae/downloads/products/osmo-pocket-4?set_region=AE",
+        "https://www.dji.com/uk/osmo-pocket-4/downloads?set_region=GB",
+        "https://www.dji.com/osmo-pocket-4/downloads"
+      ],
+      "pdf_filename": "DJI_Osmo_Pocket_4_Release_Notes_en.pdf",
+      "pdf_filename_pattern": "(?:DJI_)?Osmo_Pocket_4_Release_Notes(?:_EN)(?:[0-9]{1,8}|_[0-9]{1,8})?\\.pdf",
+      "version_field": "camera"
     }
   ]
 }
