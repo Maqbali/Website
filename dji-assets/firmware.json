@@ -7,8 +7,8 @@
       "category": "Drone · Sub-250g",
       "official_url": "https://www.dji.com/nl/downloads/products/mini-5-pro",
       "status": "ok",
-      "last_attempt_at": "2026-12-01T07:44:26Z",
-      "last_success_at": "2026-12-01T07:44:26Z",
+      "last_attempt_at": "2026-12-01T08:10:28Z",
+      "last_success_at": "2026-12-01T08:10:28Z",
       "releases": [
         {
           "version": "v01.00.0900",
@@ -20,7 +20,19 @@
             "عند فشل التحديث، أعد تشغيل الطائرة وجهاز التحكم وتطبيق DJI Fly أو DJI Assistant 2 ثم حاول مجددًا."
           ],
           "notes_untranslated": [],
-          "source_url": "https://terra-1-g.djicdn.com/6189933d30024fc1b331bffe4fe41837/mini_5_pro/RN/20261113/DJI_Mini_5_Pro_Release_Notes_EN.pdf"
+          "notes_original": [
+            "Fixed some known issues.",
+            "Added features require DJI Fly v1.21.18 or later.",
+            "Camera settings will be reset after firmware update, check the camera settings in DJI Fly.",
+            "If update fails, restart aircraft, remote controller, and DJI Fly or DJI Assistant 2 (Consumer Drones Series), and retry."
+          ],
+          "source_url": "https://terra-1-g.djicdn.com/6189933d30024fc1b331bffe4fe41837/mini_5_pro/RN/20261113/DJI_Mini_5_Pro_Release_Notes_EN.pdf",
+          "translation_memory": {
+            "Fixed some known issues.": "إصلاح بعض المشكلات المعروفة.",
+            "Added features require DJI Fly v1.21.18 or later.": "تتطلب الميزات المضافة DJI Fly v1.21.18 أو إصدارًا أحدث.",
+            "Camera settings will be reset after firmware update, check the camera settings in DJI Fly.": "تُعاد ضبط إعدادات الكاميرا بعد التحديث؛ راجعها في DJI Fly.",
+            "If update fails, restart aircraft, remote controller, and DJI Fly or DJI Assistant 2 (Consumer Drones Series), and retry.": "عند فشل التحديث، أعد تشغيل الطائرة وجهاز التحكم وتطبيق DJI Fly أو DJI Assistant 2 ثم حاول مجددًا."
+          }
         },
         {
           "version": "v01.00.0800",
@@ -32,7 +44,19 @@
             "عند فشل التحديث، أعد تشغيل الطائرة وجهاز التحكم وتطبيق DJI Fly أو DJI Assistant 2 ثم حاول مجددًا."
           ],
           "notes_untranslated": [],
-          "source_url": "https://terra-1-g.djicdn.com/6189933d30024fc1b331bffe4fe41837/mini_5_pro/RN/20261113/DJI_Mini_5_Pro_Release_Notes_EN.pdf"
+          "notes_original": [
+            "Fixed some known issues.",
+            "Added features require DJI Fly v1.21.12 or later.",
+            "Camera settings will be reset after firmware update, check the camera settings in DJI Fly.",
+            "If update fails, restart aircraft, remote controller, and DJI Fly or DJI Assistant 2 (Consumer Drones Series), and retry."
+          ],
+          "source_url": "https://terra-1-g.djicdn.com/6189933d30024fc1b331bffe4fe41837/mini_5_pro/RN/20261113/DJI_Mini_5_Pro_Release_Notes_EN.pdf",
+          "translation_memory": {
+            "Fixed some known issues.": "إصلاح بعض المشكلات المعروفة.",
+            "Added features require DJI Fly v1.21.12 or later.": "تتطلب الميزات المضافة DJI Fly v1.21.12 أو إصدارًا أحدث.",
+            "Camera settings will be reset after firmware update, check the camera settings in DJI Fly.": "تُعاد ضبط إعدادات الكاميرا بعد التحديث؛ راجعها في DJI Fly.",
+            "If update fails, restart aircraft, remote controller, and DJI Fly or DJI Assistant 2 (Consumer Drones Series), and retry.": "عند فشل التحديث، أعد تشغيل الطائرة وجهاز التحكم وتطبيق DJI Fly أو DJI Assistant 2 ثم حاول مجددًا."
+          }
         },
         {
           "version": "v01.00.0700",
@@ -44,7 +68,19 @@
             "عند فشل التحديث، أعد تشغيل الطائرة وجهاز التحكم وتطبيق DJI Fly أو DJI Assistant 2 ثم حاول مجددًا."
           ],
           "notes_untranslated": [],
-          "source_url": "https://terra-1-g.djicdn.com/6189933d30024fc1b331bffe4fe41837/mini_5_pro/RN/20261113/DJI_Mini_5_Pro_Release_Notes_EN.pdf"
+          "notes_original": [
+            "Fixed some known issues.",
+            "Added features require DJI Fly v1.21.4 or later.",
+            "Camera settings will be reset after firmware update, check the camera settings in DJI Fly.",
+            "If update fails, restart aircraft, remote controller, and DJI Fly or DJI Assistant 2 (Consumer Drones Series), and retry."
+          ],
+          "source_url": "https://terra-1-g.djicdn.com/6189933d30024fc1b331bffe4fe41837/mini_5_pro/RN/20261113/DJI_Mini_5_Pro_Release_Notes_EN.pdf",
+          "translation_memory": {
+            "Fixed some known issues.": "إصلاح بعض المشكلات المعروفة.",
+            "Added features require DJI Fly v1.21.4 or later.": "تتطلب الميزات المضافة DJI Fly v1.21.4 أو إصدارًا أحدث.",
+            "Camera settings will be reset after firmware update, check the camera settings in DJI Fly.": "تُعاد ضبط إعدادات الكاميرا بعد التحديث؛ راجعها في DJI Fly.",
+            "If update fails, restart aircraft, remote controller, and DJI Fly or DJI Assistant 2 (Consumer Drones Series), and retry.": "عند فشل التحديث، أعد تشغيل الطائرة وجهاز التحكم وتطبيق DJI Fly أو DJI Assistant 2 ثم حاول مجددًا."
+          }
         },
         {
           "version": "v01.00.0600",
@@ -56,7 +92,19 @@
             "عند فشل التحديث، أعد تشغيل الطائرة وجهاز التحكم وتطبيق DJI Fly أو DJI Assistant 2 ثم حاول مجددًا."
           ],
           "notes_untranslated": [],
-          "source_url": "https://terra-1-g.djicdn.com/6189933d30024fc1b331bffe4fe41837/mini_5_pro/RN/20261113/DJI_Mini_5_Pro_Release_Notes_EN.pdf"
+          "notes_original": [
+            "Fixed some known issues.",
+            "Added features require DJI Fly v1.21.0 or later.",
+            "Camera settings will be reset after firmware update, check the camera settings in DJI Fly.",
+            "If update fails, restart aircraft, remote controller, and DJI Fly or DJI Assistant 2 (Consumer Drones Series), and retry."
+          ],
+          "source_url": "https://terra-1-g.djicdn.com/6189933d30024fc1b331bffe4fe41837/mini_5_pro/RN/20261113/DJI_Mini_5_Pro_Release_Notes_EN.pdf",
+          "translation_memory": {
+            "Fixed some known issues.": "إصلاح بعض المشكلات المعروفة.",
+            "Added features require DJI Fly v1.21.0 or later.": "تتطلب الميزات المضافة DJI Fly v1.21.0 أو إصدارًا أحدث.",
+            "Camera settings will be reset after firmware update, check the camera settings in DJI Fly.": "تُعاد ضبط إعدادات الكاميرا بعد التحديث؛ راجعها في DJI Fly.",
+            "If update fails, restart aircraft, remote controller, and DJI Fly or DJI Assistant 2 (Consumer Drones Series), and retry.": "عند فشل التحديث، أعد تشغيل الطائرة وجهاز التحكم وتطبيق DJI Fly أو DJI Assistant 2 ثم حاول مجددًا."
+          }
         },
         {
           "version": "v01.00.0400",
@@ -70,7 +118,23 @@
             "عند فشل التحديث، أعد تشغيل الطائرة وجهاز التحكم وتطبيق DJI Fly أو DJI Assistant 2 ثم حاول مجددًا."
           ],
           "notes_untranslated": [],
-          "source_url": "https://terra-1-g.djicdn.com/6189933d30024fc1b331bffe4fe41837/mini_5_pro/RN/20261113/DJI_Mini_5_Pro_Release_Notes_EN.pdf"
+          "notes_original": [
+            "Added support for the propeller guard.",
+            "Optimized the Low Battery RTH strategy.",
+            "Fixed some known issues.",
+            "Added features require DJI Fly v1.19.4 or later.",
+            "Camera settings will be reset after firmware update, check the camera settings in DJI Fly.",
+            "If update fails, restart aircraft, remote controller, and DJI Fly or DJI Assistant 2 (Consumer Drones Series), and retry."
+          ],
+          "source_url": "https://terra-1-g.djicdn.com/6189933d30024fc1b331bffe4fe41837/mini_5_pro/RN/20261113/DJI_Mini_5_Pro_Release_Notes_EN.pdf",
+          "translation_memory": {
+            "Added support for the propeller guard.": "إضافة دعم واقي المراوح.",
+            "Optimized the Low Battery RTH strategy.": "تحسين آلية العودة التلقائية عند انخفاض البطارية.",
+            "Fixed some known issues.": "إصلاح بعض المشكلات المعروفة.",
+            "Added features require DJI Fly v1.19.4 or later.": "تتطلب الميزات المضافة DJI Fly v1.19.4 أو إصدارًا أحدث.",
+            "Camera settings will be reset after firmware update, check the camera settings in DJI Fly.": "تُعاد ضبط إعدادات الكاميرا بعد التحديث؛ راجعها في DJI Fly.",
+            "If update fails, restart aircraft, remote controller, and DJI Fly or DJI Assistant 2 (Consumer Drones Series), and retry.": "عند فشل التحديث، أعد تشغيل الطائرة وجهاز التحكم وتطبيق DJI Fly أو DJI Assistant 2 ثم حاول مجددًا."
+          }
         },
         {
           "version": "v01.00.0300",
@@ -88,7 +152,31 @@
             "عند فشل التحديث، أعد تشغيل الطائرة وجهاز التحكم وتطبيق DJI Fly أو DJI Assistant 2 ثم حاول مجددًا."
           ],
           "notes_untranslated": [],
-          "source_url": "https://terra-1-g.djicdn.com/6189933d30024fc1b331bffe4fe41837/mini_5_pro/RN/20261113/DJI_Mini_5_Pro_Release_Notes_EN.pdf"
+          "notes_original": [
+            "Added MasterShots.",
+            "Added 48mm Med-Tele mode to video mode.",
+            "Added shooting scenes such as Standard and Cycling to omnidirectional ActiveTrack, and optimized the overall performance.",
+            "Improved low-light performance in 50MP photo mode.",
+            "Improved QuickTransfer speed and stability.",
+            "Added support for entering QuickTransfer mode by pressing the side button on the aircraft.",
+            "Fixed some known issues.",
+            "Added features require DJI Fly v1.18.0 or later.",
+            "Camera settings will be reset after firmware update, check the camera settings in DJI Fly.",
+            "If update fails, restart aircraft, remote controller, and DJI Fly or DJI Assistant 2 (Consumer Drones Series), and retry."
+          ],
+          "source_url": "https://terra-1-g.djicdn.com/6189933d30024fc1b331bffe4fe41837/mini_5_pro/RN/20261113/DJI_Mini_5_Pro_Release_Notes_EN.pdf",
+          "translation_memory": {
+            "Added MasterShots.": "إضافة MasterShots.",
+            "Added 48mm Med-Tele mode to video mode.": "إضافة وضع تصوير الفيديو المقرب 48 مم.",
+            "Added shooting scenes such as Standard and Cycling to omnidirectional ActiveTrack, and optimized the overall performance.": "إضافة مشاهد تتبع Standard وCycling وتحسين أداء ActiveTrack.",
+            "Improved low-light performance in 50MP photo mode.": "تحسين أداء الصور بدقة 50 ميجابكسل في الإضاءة المنخفضة.",
+            "Improved QuickTransfer speed and stability.": "تحسين سرعة واستقرار QuickTransfer.",
+            "Added support for entering QuickTransfer mode by pressing the side button on the aircraft.": "إتاحة تفعيل QuickTransfer من زر الطائرة الجانبي.",
+            "Fixed some known issues.": "إصلاح بعض المشكلات المعروفة.",
+            "Added features require DJI Fly v1.18.0 or later.": "تتطلب الميزات المضافة DJI Fly v1.18.0 أو إصدارًا أحدث.",
+            "Camera settings will be reset after firmware update, check the camera settings in DJI Fly.": "تُعاد ضبط إعدادات الكاميرا بعد التحديث؛ راجعها في DJI Fly.",
+            "If update fails, restart aircraft, remote controller, and DJI Fly or DJI Assistant 2 (Consumer Drones Series), and retry.": "عند فشل التحديث، أعد تشغيل الطائرة وجهاز التحكم وتطبيق DJI Fly أو DJI Assistant 2 ثم حاول مجددًا."
+          }
         }
       ],
       "latest_detected_at": null
@@ -99,72 +187,135 @@
       "category": "كاميرا تصوير محمولة",
       "official_url": "https://www.dji.com/osmo-pocket-4/downloads",
       "status": "ok",
-      "last_attempt_at": "2026-12-01T07:44:26Z",
-      "last_success_at": "2026-12-01T07:44:26Z",
+      "last_attempt_at": "2026-12-01T08:10:28Z",
+      "last_success_at": "2026-12-01T08:10:28Z",
       "releases": [
         {
           "version": "v01.05.01.31",
           "date": "2026-11-25",
           "notes_ar": [
-            "إصلاح بعض المشكلات المعروفة."
+            "تحسين جودة الفيديو عند التقريب 2x و4x للفيديوهات المسجلة بمعدل 30 إطارًا في الثانية أو أقل، مع تعزيز التفاصيل وتقليل التشويش.",
+            "عند إيقاف تشغيل الكاميرا، يمكن توصيلها بالكمبيوتر أو بهاتف يدعم OTG باستخدام كابل USB في وضع USB لإدارة المقاطع المصورة.",
+            "عند إيقاف تشغيل الكاميرا ودخولها وضع السكون، يمكن معاينة المقاطع وتنزيلها باستخدام أحدث إصدار من تطبيق DJI Mimo.",
+            "إصلاح بعض المشكلات المعروفة.",
+            "1. عند فشل التحديث: أعد تشغيل Osmo Pocket 4 وDJI Mimo، ثم فعّل Wi-Fi وBluetooth في الهاتف، ووصل الكاميرا بتطبيق DJI Mimo وأعد محاولة التحديث. تواصل مع دعم DJI إذا تكرر الفشل. 2. تحديث الملحقات: عند توصيل مقبض البطارية وإضاءة التعبئة بالكاميرا، يتم تحديثهما مع برنامج الكاميرا الثابت. يظهر إشعار على الشاشة عند اكتمال التحديث؛ لا تفصل الملحقات قبل اكتماله. لتحديث برنامج جهاز التحكم Osmo FrameTap، وصّله بتطبيق DJI Mimo. لا يدعم جهاز التحكم الاتصال بالهاتف والكاميرا في وقت واحد. افصل Osmo Pocket 4 قبل التحديث. 3. عند استخدام سلسلة DJI Mic، تأكد من تحديث المرسل إلى أحدث إصدار متوافق: DJI Mic Mini 2: v02.03.17.00 أو أحدث؛ DJI Mic 3: v02.00.11.01 أو أحدث؛ DJI Mic Mini: v01.01.00.56 أو أحدث؛ DJI Mic 2: v04.05.01.11 أو أحدث."
           ],
-          "notes_untranslated": [
+          "notes_untranslated": [],
+          "notes_original": [
             "Improved video quality at 2x and 4x zoom for videos recorded at 30 fps or lower, enhancing detail and further reducing noise.",
             "When powered off, the camera can be connected to a computer or an OTG -compatible phone with a USB cable in USB mode to manage came ra footage.",
             "When the camera is powered off and enters sleep mode, you can preview and download footage using the latest DJI Mimo app.",
+            "Fixed some known issues.",
             "1. If the update fails, follow the steps for troubleshooting. a. Restart Osmo Pocket 4 and DJI Mimo. b. Enable Wi-Fi and Bluetooth on the mobile device. c. Connect Osmo Pocket 4 to DJI Mimo and try the update again. Contact DJI Support if the update fails again. 2. Accessory updates: a. Once connected to the camera, the battery handle and fill light will be updated together with the camera firmware. A prompt will appear on the camera screen when the update is complete. Do not remove the accessories until the update completes. b. Connect Osmo FrameTap remote controller to DJI Mimo to update its firmware. The remote controller does not support simultaneous connections to a mobile device and Osmo Pocket 4. Disconnect Osmo Pocket 4 before updating. 3. When using with DJI Mic series, make sure the transmitter is updated to the latest compatible version: DJI Mic Mini 2 Transmitter: v02.03.17.00 or above DJI Mic 3 Transmitter: v02.00.11.01 or above DJI Mic Mini Transmitter: v01.01.00.56 or above DJI Mic 2 Transmitter: v04.05.01.11 or above"
           ],
-          "source_url": "https://terra-1-g.djicdn.com/6189933d30024fc1b331bffe4fe41837/osmo-pocket-4/RN/20261125/DJI_Osmo_Pocket_4_Release_Notes_en.pdf"
+          "source_url": "https://terra-1-g.djicdn.com/6189933d30024fc1b331bffe4fe41837/osmo-pocket-4/RN/20261125/DJI_Osmo_Pocket_4_Release_Notes_en.pdf",
+          "translation_memory": {
+            "Improved video quality at 2x and 4x zoom for videos recorded at 30 fps or lower, enhancing detail and further reducing noise.": "تحسين جودة الفيديو عند التقريب 2x و4x للفيديوهات المسجلة بمعدل 30 إطارًا في الثانية أو أقل، مع تعزيز التفاصيل وتقليل التشويش.",
+            "When powered off, the camera can be connected to a computer or an OTG -compatible phone with a USB cable in USB mode to manage came ra footage.": "عند إيقاف تشغيل الكاميرا، يمكن توصيلها بالكمبيوتر أو بهاتف يدعم OTG باستخدام كابل USB في وضع USB لإدارة المقاطع المصورة.",
+            "When the camera is powered off and enters sleep mode, you can preview and download footage using the latest DJI Mimo app.": "عند إيقاف تشغيل الكاميرا ودخولها وضع السكون، يمكن معاينة المقاطع وتنزيلها باستخدام أحدث إصدار من تطبيق DJI Mimo.",
+            "Fixed some known issues.": "إصلاح بعض المشكلات المعروفة.",
+            "1. If the update fails, follow the steps for troubleshooting. a. Restart Osmo Pocket 4 and DJI Mimo. b. Enable Wi-Fi and Bluetooth on the mobile device. c. Connect Osmo Pocket 4 to DJI Mimo and try the update again. Contact DJI Support if the update fails again. 2. Accessory updates: a. Once connected to the camera, the battery handle and fill light will be updated together with the camera firmware. A prompt will appear on the camera screen when the update is complete. Do not remove the accessories until the update completes. b. Connect Osmo FrameTap remote controller to DJI Mimo to update its firmware. The remote controller does not support simultaneous connections to a mobile device and Osmo Pocket 4. Disconnect Osmo Pocket 4 before updating. 3. When using with DJI Mic series, make sure the transmitter is updated to the latest compatible version: DJI Mic Mini 2 Transmitter: v02.03.17.00 or above DJI Mic 3 Transmitter: v02.00.11.01 or above DJI Mic Mini Transmitter: v01.01.00.56 or above DJI Mic 2 Transmitter: v04.05.01.11 or above": "1. عند فشل التحديث: أعد تشغيل Osmo Pocket 4 وDJI Mimo، ثم فعّل Wi-Fi وBluetooth في الهاتف، ووصل الكاميرا بتطبيق DJI Mimo وأعد محاولة التحديث. تواصل مع دعم DJI إذا تكرر الفشل. 2. تحديث الملحقات: عند توصيل مقبض البطارية وإضاءة التعبئة بالكاميرا، يتم تحديثهما مع برنامج الكاميرا الثابت. يظهر إشعار على الشاشة عند اكتمال التحديث؛ لا تفصل الملحقات قبل اكتماله. لتحديث برنامج جهاز التحكم Osmo FrameTap، وصّله بتطبيق DJI Mimo. لا يدعم جهاز التحكم الاتصال بالهاتف والكاميرا في وقت واحد. افصل Osmo Pocket 4 قبل التحديث. 3. عند استخدام سلسلة DJI Mic، تأكد من تحديث المرسل إلى أحدث إصدار متوافق: DJI Mic Mini 2: v02.03.17.00 أو أحدث؛ DJI Mic 3: v02.00.11.01 أو أحدث؛ DJI Mic Mini: v01.01.00.56 أو أحدث؛ DJI Mic 2: v04.05.01.11 أو أحدث."
+          }
         },
         {
           "version": "v01.04.12.35",
           "date": "2026-10-29",
           "notes_ar": [
-            "إصلاح بعض المشكلات المعروفة."
+            "إصلاح بعض المشكلات المعروفة.",
+            "1. عند فشل التحديث: أعد تشغيل Osmo Pocket 4 وDJI Mimo، ثم فعّل Wi-Fi وBluetooth في الهاتف، ووصل الكاميرا بتطبيق DJI Mimo وأعد محاولة التحديث. تواصل مع دعم DJI إذا تكرر الفشل. 2. تحديث الملحقات: عند توصيل مقبض البطارية وإضاءة التعبئة بالكاميرا، يتم تحديثهما مع برنامج الكاميرا الثابت. يظهر إشعار على الشاشة عند اكتمال التحديث؛ لا تفصل الملحقات قبل اكتماله. لتحديث برنامج جهاز التحكم Osmo FrameTap، وصّله بتطبيق DJI Mimo. لا يدعم جهاز التحكم الاتصال بالهاتف والكاميرا في وقت واحد. افصل Osmo Pocket 4 قبل التحديث. 3. عند استخدام سلسلة DJI Mic، تأكد من تحديث المرسل إلى أحدث إصدار متوافق: DJI Mic Mini 2: v02.03.17.00 أو أحدث؛ DJI Mic 3: v02.00.11.01 أو أحدث؛ DJI Mic Mini: v01.01.00.56 أو أحدث؛ DJI Mic 2: v04.05.01.11 أو أحدث."
           ],
-          "notes_untranslated": [
+          "notes_untranslated": [],
+          "notes_original": [
+            "Fixed some known issues.",
             "1. If the update fails, follow the steps for troubleshooting. a. Restart Osmo Pocket 4 and DJI Mimo. b. Enable Wi-Fi and Bluetooth on the mobile device. c. Connect Osmo Pocket 4 to DJI Mimo and try the update again. Contact DJI Support if the update fails again. 2. Accessory updates: a. Once connected to the camera, the battery handle and fill light will be updated together with the camera firmware. A prompt will appear on the camera screen when the update is complete. Do not remove the accessories until the update completes. b. Connect Osmo FrameTap remote controller to DJI Mimo to update its firmware. The remote controller does not support simultaneous connections to a mobile device and Osmo Pocket 4. Disconnect Osmo Pocket 4 before updating. 3. When using with DJI Mic series, make sure the transmitter is updated to the latest compatible version: DJI Mic Mini 2 Transmitter: v02.03.17.00 or above DJI Mic 3 Transmitter: v02.00.11.01 or above DJI Mic Mini Transmitter: v01.01.00.56 or above DJI Mic 2 Transmitter: v04.05.01.11 or above"
           ],
-          "source_url": "https://terra-1-g.djicdn.com/6189933d30024fc1b331bffe4fe41837/osmo-pocket-4/RN/20261125/DJI_Osmo_Pocket_4_Release_Notes_en.pdf"
+          "source_url": "https://terra-1-g.djicdn.com/6189933d30024fc1b331bffe4fe41837/osmo-pocket-4/RN/20261125/DJI_Osmo_Pocket_4_Release_Notes_en.pdf",
+          "translation_memory": {
+            "Fixed some known issues.": "إصلاح بعض المشكلات المعروفة.",
+            "1. If the update fails, follow the steps for troubleshooting. a. Restart Osmo Pocket 4 and DJI Mimo. b. Enable Wi-Fi and Bluetooth on the mobile device. c. Connect Osmo Pocket 4 to DJI Mimo and try the update again. Contact DJI Support if the update fails again. 2. Accessory updates: a. Once connected to the camera, the battery handle and fill light will be updated together with the camera firmware. A prompt will appear on the camera screen when the update is complete. Do not remove the accessories until the update completes. b. Connect Osmo FrameTap remote controller to DJI Mimo to update its firmware. The remote controller does not support simultaneous connections to a mobile device and Osmo Pocket 4. Disconnect Osmo Pocket 4 before updating. 3. When using with DJI Mic series, make sure the transmitter is updated to the latest compatible version: DJI Mic Mini 2 Transmitter: v02.03.17.00 or above DJI Mic 3 Transmitter: v02.00.11.01 or above DJI Mic Mini Transmitter: v01.01.00.56 or above DJI Mic 2 Transmitter: v04.05.01.11 or above": "1. عند فشل التحديث: أعد تشغيل Osmo Pocket 4 وDJI Mimo، ثم فعّل Wi-Fi وBluetooth في الهاتف، ووصل الكاميرا بتطبيق DJI Mimo وأعد محاولة التحديث. تواصل مع دعم DJI إذا تكرر الفشل. 2. تحديث الملحقات: عند توصيل مقبض البطارية وإضاءة التعبئة بالكاميرا، يتم تحديثهما مع برنامج الكاميرا الثابت. يظهر إشعار على الشاشة عند اكتمال التحديث؛ لا تفصل الملحقات قبل اكتماله. لتحديث برنامج جهاز التحكم Osmo FrameTap، وصّله بتطبيق DJI Mimo. لا يدعم جهاز التحكم الاتصال بالهاتف والكاميرا في وقت واحد. افصل Osmo Pocket 4 قبل التحديث. 3. عند استخدام سلسلة DJI Mic، تأكد من تحديث المرسل إلى أحدث إصدار متوافق: DJI Mic Mini 2: v02.03.17.00 أو أحدث؛ DJI Mic 3: v02.00.11.01 أو أحدث؛ DJI Mic Mini: v01.01.00.56 أو أحدث؛ DJI Mic 2: v04.05.01.11 أو أحدث."
+          }
         },
         {
           "version": "v01.04.12.16",
           "date": "2026-10-14",
           "notes_ar": [
-            "إصلاح بعض المشكلات المعروفة."
+            "إضافة دعم النقل التلقائي للوسائط (Auto Media Transfer) على HarmonyOS. يمكن نقل الصور والفيديوهات الملتقطة حديثًا تلقائيًا إلى ألبوم الهاتف بعد إيقاف تشغيل الكاميرا، كما يمكن نقل الصور الجديدة فورًا. ولتجربة أكثر استقرارًا، يُوصى باقتران الكاميرا بجهاز يعمل بنظام HarmonyOS 7.0 أو أحدث، والتأكد من أن شحن بطارية الكاميرا يتجاوز 15%.",
+            "إضافة خيار ActiveTrack إلى وظيفتي الضغط مرة واحدة والضغط مرتين على الزر المخصص.",
+            "تحديث ملفات LUT من D-Log إلى Rec.709 ومن D-Log إلى Rec.709 Vivid إلى الإصدار v2.0، لتحسين دقة إعادة إنتاج الألوان واتساقها.",
+            "تحسين تجربة الاستخدام وجودة الصورة في بعض حالات التصوير.",
+            "إصلاح بعض المشكلات المعروفة.",
+            "1. عند فشل التحديث: أعد تشغيل Osmo Pocket 4 وDJI Mimo، ثم فعّل Wi-Fi وBluetooth في الهاتف، ووصل الكاميرا بتطبيق DJI Mimo وأعد محاولة التحديث. تواصل مع دعم DJI إذا تكرر الفشل. 2. تحديث الملحقات: عند توصيل مقبض البطارية وإضاءة التعبئة بالكاميرا، يتم تحديثهما مع برنامج الكاميرا الثابت. يظهر إشعار على الشاشة عند اكتمال التحديث؛ لا تفصل الملحقات قبل اكتماله. لتحديث برنامج جهاز التحكم Osmo FrameTap، وصّله بتطبيق DJI Mimo. لا يدعم جهاز التحكم الاتصال بالهاتف والكاميرا في وقت واحد. افصل Osmo Pocket 4 قبل التحديث. 3. عند استخدام سلسلة DJI Mic، تأكد من تحديث المرسل إلى أحدث إصدار متوافق: DJI Mic Mini 2: v02.03.17.00 أو أحدث؛ DJI Mic 3: v02.00.11.01 أو أحدث؛ DJI Mic Mini: v01.01.00.56 أو أحدث؛ DJI Mic 2: v04.05.01.11 أو أحدث."
           ],
-          "notes_untranslated": [
+          "notes_untranslated": [],
+          "notes_original": [
             "Added support for Auto Media Transfer on HarmonyOS. Newly captured photos and videos can be automatically transferred to your mobile device album after the camera powers off; newly captured photos can also be instantly transferred to your mobile device album. For a more stable experience, it is recommended to pair the camera with a mobile device running HarmonyOS 7.0 or later, and to ensure t he camera battery is above 15%.",
             "Added an ActiveTrack option to the single -press and double-press functions of the Custom Button.",
             "Updated the D-Log to Rec.709 and D-Log to Rec.709 vivid LUT files to v2.0, improving the accuracy and consistency of color repr oduction.",
             "Optimized the interaction experience and image quality in certain scenarios.",
+            "Fixed some known issues.",
             "1. If the update fails, follow the steps for troubleshooting. a. Restart Osmo Pocket 4 and DJI Mimo. b. Enable Wi-Fi and Bluetooth on the mobile device. c. Connect Osmo Pocket 4 to DJI Mimo and try the update again. Contact DJI Support if the update fails again. 2. Accessory updates: a. Once connected to the camera, the battery handle and fill light will be updated together with the camera firmware. A prompt will appear on the camera screen when the update is complete. Do not remove the accessories until the update completes. b. Connect Osmo FrameTap remote controller to DJI Mimo to update its firmware. The remote controller does not support simultaneous connections to a mobile device and Osmo Pocket 4. Disconnect Osmo Pocket 4 before updating. 3. When using with DJI Mic series, make sure the transmitter is updated to the latest compatible version: DJI Mic Mini 2 Transmitter: v02.03.17.00 or above DJI Mic 3 Transmitter: v02.00.11.01 or above DJI Mic Mini Transmitter: v01.01.00.56 or above DJI Mic 2 Transmitter: v04.05.01.11 or above"
           ],
-          "source_url": "https://terra-1-g.djicdn.com/6189933d30024fc1b331bffe4fe41837/osmo-pocket-4/RN/20261125/DJI_Osmo_Pocket_4_Release_Notes_en.pdf"
+          "source_url": "https://terra-1-g.djicdn.com/6189933d30024fc1b331bffe4fe41837/osmo-pocket-4/RN/20261125/DJI_Osmo_Pocket_4_Release_Notes_en.pdf",
+          "translation_memory": {
+            "Added support for Auto Media Transfer on HarmonyOS. Newly captured photos and videos can be automatically transferred to your mobile device album after the camera powers off; newly captured photos can also be instantly transferred to your mobile device album. For a more stable experience, it is recommended to pair the camera with a mobile device running HarmonyOS 7.0 or later, and to ensure t he camera battery is above 15%.": "إضافة دعم النقل التلقائي للوسائط (Auto Media Transfer) على HarmonyOS. يمكن نقل الصور والفيديوهات الملتقطة حديثًا تلقائيًا إلى ألبوم الهاتف بعد إيقاف تشغيل الكاميرا، كما يمكن نقل الصور الجديدة فورًا. ولتجربة أكثر استقرارًا، يُوصى باقتران الكاميرا بجهاز يعمل بنظام HarmonyOS 7.0 أو أحدث، والتأكد من أن شحن بطارية الكاميرا يتجاوز 15%.",
+            "Added an ActiveTrack option to the single -press and double-press functions of the Custom Button.": "إضافة خيار ActiveTrack إلى وظيفتي الضغط مرة واحدة والضغط مرتين على الزر المخصص.",
+            "Updated the D-Log to Rec.709 and D-Log to Rec.709 vivid LUT files to v2.0, improving the accuracy and consistency of color repr oduction.": "تحديث ملفات LUT من D-Log إلى Rec.709 ومن D-Log إلى Rec.709 Vivid إلى الإصدار v2.0، لتحسين دقة إعادة إنتاج الألوان واتساقها.",
+            "Optimized the interaction experience and image quality in certain scenarios.": "تحسين تجربة الاستخدام وجودة الصورة في بعض حالات التصوير.",
+            "Fixed some known issues.": "إصلاح بعض المشكلات المعروفة.",
+            "1. If the update fails, follow the steps for troubleshooting. a. Restart Osmo Pocket 4 and DJI Mimo. b. Enable Wi-Fi and Bluetooth on the mobile device. c. Connect Osmo Pocket 4 to DJI Mimo and try the update again. Contact DJI Support if the update fails again. 2. Accessory updates: a. Once connected to the camera, the battery handle and fill light will be updated together with the camera firmware. A prompt will appear on the camera screen when the update is complete. Do not remove the accessories until the update completes. b. Connect Osmo FrameTap remote controller to DJI Mimo to update its firmware. The remote controller does not support simultaneous connections to a mobile device and Osmo Pocket 4. Disconnect Osmo Pocket 4 before updating. 3. When using with DJI Mic series, make sure the transmitter is updated to the latest compatible version: DJI Mic Mini 2 Transmitter: v02.03.17.00 or above DJI Mic 3 Transmitter: v02.00.11.01 or above DJI Mic Mini Transmitter: v01.01.00.56 or above DJI Mic 2 Transmitter: v04.05.01.11 or above": "1. عند فشل التحديث: أعد تشغيل Osmo Pocket 4 وDJI Mimo، ثم فعّل Wi-Fi وBluetooth في الهاتف، ووصل الكاميرا بتطبيق DJI Mimo وأعد محاولة التحديث. تواصل مع دعم DJI إذا تكرر الفشل. 2. تحديث الملحقات: عند توصيل مقبض البطارية وإضاءة التعبئة بالكاميرا، يتم تحديثهما مع برنامج الكاميرا الثابت. يظهر إشعار على الشاشة عند اكتمال التحديث؛ لا تفصل الملحقات قبل اكتماله. لتحديث برنامج جهاز التحكم Osmo FrameTap، وصّله بتطبيق DJI Mimo. لا يدعم جهاز التحكم الاتصال بالهاتف والكاميرا في وقت واحد. افصل Osmo Pocket 4 قبل التحديث. 3. عند استخدام سلسلة DJI Mic، تأكد من تحديث المرسل إلى أحدث إصدار متوافق: DJI Mic Mini 2: v02.03.17.00 أو أحدث؛ DJI Mic 3: v02.00.11.01 أو أحدث؛ DJI Mic Mini: v01.01.00.56 أو أحدث؛ DJI Mic 2: v04.05.01.11 أو أحدث."
+          }
         },
         {
           "version": "v01.03.14.04",
           "date": "2026-09-08",
           "notes_ar": [
-            "إصلاح بعض المشكلات المعروفة."
+            "إضافة وضع ألوان HDR بعمق 10 بت لتسجيل فيديو بمدى ديناميكي عالٍ. للحصول على أفضل تجربة مشاهدة، شغّل المقاطع على جهاز يدعم عرض HDR.",
+            "إضافة دعم تحسين HDR في وضع الصور. للحصول على أفضل تجربة مشاهدة، اعرض المحتوى على جهاز يدعم المدى الديناميكي العالي.",
+            "إضافة وضع ألوان D-Log بعمق 10 بت للتصوير بالحركة البطيئة.",
+            "إضافة دعم تحريك مثبت الكاميرا قطريًا بزاوية 45° بواسطة عصا التحكم.",
+            "تحسين تجربة الاستخدام وجودة الصورة في بعض حالات التصوير.",
+            "إصلاح بعض المشكلات المعروفة.",
+            "1. عند فشل التحديث: أعد تشغيل Osmo Pocket 4 وDJI Mimo، ثم فعّل Wi-Fi وBluetooth في الهاتف، ووصل الكاميرا بتطبيق DJI Mimo وأعد محاولة التحديث. تواصل مع دعم DJI إذا تكرر الفشل. 2. تحديث الملحقات: عند توصيل مقبض البطارية وإضاءة التعبئة بالكاميرا، يتم تحديثهما مع برنامج الكاميرا الثابت. يظهر إشعار على الشاشة عند اكتمال التحديث؛ لا تفصل الملحقات قبل اكتماله. لتحديث برنامج جهاز التحكم Osmo FrameTap، وصّله بتطبيق DJI Mimo. لا يدعم جهاز التحكم الاتصال بالهاتف والكاميرا في وقت واحد. افصل Osmo Pocket 4 قبل التحديث. 3. عند استخدام سلسلة DJI Mic، تأكد من تحديث المرسل إلى أحدث إصدار متوافق: DJI Mic Mini 2: v02.03.17.00 أو أحدث؛ DJI Mic 3: v02.00.11.01 أو أحدث؛ DJI Mic Mini: v01.01.00.56 أو أحدث؛ DJI Mic 2: v04.05.01.11 أو أحدث."
           ],
-          "notes_untranslated": [
+          "notes_untranslated": [],
+          "notes_original": [
             "Added HDR 10-bit color mode, supporting 10-bit high dynamic range video capture. Play back footage on a device that supports high dynamic range display for the best viewing experience.",
             "Added support for HDR Enhancement in Photo mode. Play back footage on a device that supports high dynamic range display for the best viewing experience.",
             "Added a D-Log 10-bit color mode for slow motion.",
             "Added joystick support for 45° diagonal gimbal movement.",
             "Optimized the interaction experience and image quality in certain scenarios.",
+            "Fixed some known issues.",
             "1. If the update fails, follow the steps for troubleshooting. a. Restart Osmo Pocket 4 and DJI Mimo. b. Enable Wi-Fi and Bluetooth on the mobile device. c. Connect Osmo Pocket 4 to DJI Mimo and try the update again. Contact DJI Support if the update fails again. 2. Accessory updates: a. Once connected to the camera, the battery handle and fill light will be updated together with the camera firmware. A prompt will appear on the camera screen when the update is complete. Do not remove the accessories until the update completes. b. Connect Osmo FrameTap remote controller to DJI Mimo to update its firmware. The remote controller does not support simultaneous connections to a mobile device and Osmo Pocket 4. Disconnect Osmo Pocket 4 before updating. 3. When using with DJI Mic series, make sure the transmitter is updated to the latest compatible version: DJI Mic Mini 2 Transmitter: v02.03.17.00 or above DJI Mic 3 Transmitter: v02.00.11.01 or above DJI Mic Mini Transmitter: v01.01.00.56 or above DJI Mic 2 Transmitter: v04.05.01.11 or above"
           ],
-          "source_url": "https://terra-1-g.djicdn.com/6189933d30024fc1b331bffe4fe41837/osmo-pocket-4/RN/20261125/DJI_Osmo_Pocket_4_Release_Notes_en.pdf"
+          "source_url": "https://terra-1-g.djicdn.com/6189933d30024fc1b331bffe4fe41837/osmo-pocket-4/RN/20261125/DJI_Osmo_Pocket_4_Release_Notes_en.pdf",
+          "translation_memory": {
+            "Added HDR 10-bit color mode, supporting 10-bit high dynamic range video capture. Play back footage on a device that supports high dynamic range display for the best viewing experience.": "إضافة وضع ألوان HDR بعمق 10 بت لتسجيل فيديو بمدى ديناميكي عالٍ. للحصول على أفضل تجربة مشاهدة، شغّل المقاطع على جهاز يدعم عرض HDR.",
+            "Added support for HDR Enhancement in Photo mode. Play back footage on a device that supports high dynamic range display for the best viewing experience.": "إضافة دعم تحسين HDR في وضع الصور. للحصول على أفضل تجربة مشاهدة، اعرض المحتوى على جهاز يدعم المدى الديناميكي العالي.",
+            "Added a D-Log 10-bit color mode for slow motion.": "إضافة وضع ألوان D-Log بعمق 10 بت للتصوير بالحركة البطيئة.",
+            "Added joystick support for 45° diagonal gimbal movement.": "إضافة دعم تحريك مثبت الكاميرا قطريًا بزاوية 45° بواسطة عصا التحكم.",
+            "Optimized the interaction experience and image quality in certain scenarios.": "تحسين تجربة الاستخدام وجودة الصورة في بعض حالات التصوير.",
+            "Fixed some known issues.": "إصلاح بعض المشكلات المعروفة.",
+            "1. If the update fails, follow the steps for troubleshooting. a. Restart Osmo Pocket 4 and DJI Mimo. b. Enable Wi-Fi and Bluetooth on the mobile device. c. Connect Osmo Pocket 4 to DJI Mimo and try the update again. Contact DJI Support if the update fails again. 2. Accessory updates: a. Once connected to the camera, the battery handle and fill light will be updated together with the camera firmware. A prompt will appear on the camera screen when the update is complete. Do not remove the accessories until the update completes. b. Connect Osmo FrameTap remote controller to DJI Mimo to update its firmware. The remote controller does not support simultaneous connections to a mobile device and Osmo Pocket 4. Disconnect Osmo Pocket 4 before updating. 3. When using with DJI Mic series, make sure the transmitter is updated to the latest compatible version: DJI Mic Mini 2 Transmitter: v02.03.17.00 or above DJI Mic 3 Transmitter: v02.00.11.01 or above DJI Mic Mini Transmitter: v01.01.00.56 or above DJI Mic 2 Transmitter: v04.05.01.11 or above": "1. عند فشل التحديث: أعد تشغيل Osmo Pocket 4 وDJI Mimo، ثم فعّل Wi-Fi وBluetooth في الهاتف، ووصل الكاميرا بتطبيق DJI Mimo وأعد محاولة التحديث. تواصل مع دعم DJI إذا تكرر الفشل. 2. تحديث الملحقات: عند توصيل مقبض البطارية وإضاءة التعبئة بالكاميرا، يتم تحديثهما مع برنامج الكاميرا الثابت. يظهر إشعار على الشاشة عند اكتمال التحديث؛ لا تفصل الملحقات قبل اكتماله. لتحديث برنامج جهاز التحكم Osmo FrameTap، وصّله بتطبيق DJI Mimo. لا يدعم جهاز التحكم الاتصال بالهاتف والكاميرا في وقت واحد. افصل Osmo Pocket 4 قبل التحديث. 3. عند استخدام سلسلة DJI Mic، تأكد من تحديث المرسل إلى أحدث إصدار متوافق: DJI Mic Mini 2: v02.03.17.00 أو أحدث؛ DJI Mic 3: v02.00.11.01 أو أحدث؛ DJI Mic Mini: v01.01.00.56 أو أحدث؛ DJI Mic 2: v04.05.01.11 أو أحدث."
+          }
         },
         {
           "version": "v01.03.10.05",
           "date": "2026-08-04",
           "notes_ar": [
-            "إصلاح بعض المشكلات المعروفة."
+            "إضافة خدمة التخزين السحابي للكاميرا (Camera Cloud Service) لرفع ملفاتها إلى التخزين السحابي. تختلف الخدمات المدعومة بحسب البلد أو المنطقة ونوع الجهاز المحمول، وتشمل حاليًا Google Drive وOneDrive ووحدة NAS الخاصة بالمستخدم. وقد تتغير الخدمات المدعومة في التحديثات القادمة.",
+            "إضافة دعم تتبع الإطار (Frame Tracking). تختار الكاميرا تلقائيًا هدفًا مناسبًا لتقنية ActiveTrack. عند تحول إطار الهدف إلى اللون الأصفر، اضغط عصا التحكم مرة واحدة لبدء التتبع مع الحفاظ على تكوين اللقطة الحالي.",
+            "إضافة دعم الضبط التلقائي لسطوع إضاءة التعبئة ودرجة حرارتها اللونية. عند تفعيله، يتكيف السطوع ودرجة حرارة اللون تلقائيًا مع المشهد دون الحاجة إلى تعديلات يدوية متكررة.",
+            "إضافة إعداد الضغط المطول للزر المخصص، بحيث يمكن الضغط عليه مطولًا للتقريب إلى الخارج أو فتح قائمة الإعدادات المخصصة.",
+            "إضافة زر مخصص افتراضي في وضع التصوير العمودي، يدعم الضغط مرة أو مرتين أو ثلاث مرات والضغط المطول، مع إمكانية تخصيص وظائفه في الإعدادات.",
+            "إضافة دعم جهاز التحكم عن بُعد Osmo FrameTap لضبط اتجاه مثبت الكاميرا وتكوين اللقطة بحرية أثناء التسجيل عن بُعد.",
+            "إضافة حفظ الوضع في Smart Gimbal Mode، بحيث تحتفظ الكاميرا بآخر وضع ذكي للمثبت بعد إعادة تشغيلها.",
+            "إضافة التقريب إلى Smart Gimbal Mode. أثناء التتبع، يمكن تحريك عصا التحكم أو الضغط على الزر مرة واحدة أو مرتين أو الضغط عليه مطولًا للتحكم بالتقريب.",
+            "تحسين تجربة الاستخدام وجودة الصورة في بعض حالات التصوير.",
+            "إصلاح بعض المشكلات المعروفة.",
+            "1. عند فشل التحديث: أعد تشغيل Osmo Pocket 4 وDJI Mimo، ثم فعّل Wi-Fi وBluetooth في الهاتف، ووصل الكاميرا بتطبيق DJI Mimo وأعد محاولة التحديث. تواصل مع دعم DJI إذا تكرر الفشل. 2. تحديث الملحقات: عند توصيل مقبض البطارية وإضاءة التعبئة بالكاميرا، يتم تحديثهما مع برنامج الكاميرا الثابت. يظهر إشعار على الشاشة عند اكتمال التحديث؛ لا تفصل الملحقات قبل اكتماله. لتحديث برنامج جهاز التحكم Osmo FrameTap، وصّله بتطبيق DJI Mimo. لا يدعم جهاز التحكم الاتصال بالهاتف والكاميرا في وقت واحد."
           ],
-          "notes_untranslated": [
+          "notes_untranslated": [],
+          "notes_original": [
             "Added Camera Cloud Service, supporting uploading camera files to cloud storage. The supported cloud services vary depending on country/region and mobile device type. Currently supported services include Google Drive, OneDrive, and the user's own NAS. Supported service s may be adjusted in future updates.",
             "Added support for Frame Tracking. The camera automatically matches and selects an ActiveTrack subject. When the subject frame turns yellow, press the joystick once to start tracking while maintaining the current composition.",
             "Added support for automatic brightness and color temperature adjustment for the fill light. When enabled, brightness and color temperature automatically adapt to the current scene without frequent manual adjustments.",
@@ -174,55 +325,116 @@
             "Added mode memory to Smart Gimbal Mode. After restarting the camera, it will stay in the last selected smart gimbal mode.",
             "Added zoom to Smart Gimbal Mode. During tracking, push the joystick, or press, double press, or press and hold the button to zoom.",
             "Optimized the interaction experience and image quality in certain scenarios.",
+            "Fixed some known issues.",
             "1. If the update fails, follow the steps for troubleshooting. a. Restart Osmo Pocket 4 and DJI Mimo. b. Enable Wi-Fi and Bluetooth on the mobile device. c. Connect Osmo Pocket 4 to DJI Mimo and try the update again. Contact DJI Support if the update fails again. 2. Accessory updates: a. Once connected to the camera, the battery handle and fill light will be updated together with the camera firmware. A prompt will appear on the camera screen when the update is complete. Do not remove the accessories until the update completes. b. Connect Osmo FrameTap remote controller to DJI Mimo to update its firmware. The remote controller does not support simultaneous connections to a mobile device and Osmo Pocket 4."
           ],
-          "source_url": "https://terra-1-g.djicdn.com/6189933d30024fc1b331bffe4fe41837/osmo-pocket-4/RN/20261125/DJI_Osmo_Pocket_4_Release_Notes_en.pdf"
+          "source_url": "https://terra-1-g.djicdn.com/6189933d30024fc1b331bffe4fe41837/osmo-pocket-4/RN/20261125/DJI_Osmo_Pocket_4_Release_Notes_en.pdf",
+          "translation_memory": {
+            "Added Camera Cloud Service, supporting uploading camera files to cloud storage. The supported cloud services vary depending on country/region and mobile device type. Currently supported services include Google Drive, OneDrive, and the user's own NAS. Supported service s may be adjusted in future updates.": "إضافة خدمة التخزين السحابي للكاميرا (Camera Cloud Service) لرفع ملفاتها إلى التخزين السحابي. تختلف الخدمات المدعومة بحسب البلد أو المنطقة ونوع الجهاز المحمول، وتشمل حاليًا Google Drive وOneDrive ووحدة NAS الخاصة بالمستخدم. وقد تتغير الخدمات المدعومة في التحديثات القادمة.",
+            "Added support for Frame Tracking. The camera automatically matches and selects an ActiveTrack subject. When the subject frame turns yellow, press the joystick once to start tracking while maintaining the current composition.": "إضافة دعم تتبع الإطار (Frame Tracking). تختار الكاميرا تلقائيًا هدفًا مناسبًا لتقنية ActiveTrack. عند تحول إطار الهدف إلى اللون الأصفر، اضغط عصا التحكم مرة واحدة لبدء التتبع مع الحفاظ على تكوين اللقطة الحالي.",
+            "Added support for automatic brightness and color temperature adjustment for the fill light. When enabled, brightness and color temperature automatically adapt to the current scene without frequent manual adjustments.": "إضافة دعم الضبط التلقائي لسطوع إضاءة التعبئة ودرجة حرارتها اللونية. عند تفعيله، يتكيف السطوع ودرجة حرارة اللون تلقائيًا مع المشهد دون الحاجة إلى تعديلات يدوية متكررة.",
+            "Added a press-and-hold setting for the Custom Button. Press and hold the Custom Button to zoom out or open the custom settings menu.": "إضافة إعداد الضغط المطول للزر المخصص، بحيث يمكن الضغط عليه مطولًا للتقريب إلى الخارج أو فتح قائمة الإعدادات المخصصة.",
+            "Added a virtual custom button in portrait mode, supporting single press, double press, triple press, and press and hold action, which can be customized in t he settings.": "إضافة زر مخصص افتراضي في وضع التصوير العمودي، يدعم الضغط مرة أو مرتين أو ثلاث مرات والضغط المطول، مع إمكانية تخصيص وظائفه في الإعدادات.",
+            "Added support for the Osmo FrameTap remote controller, allowing free adjustment of gimbal direction and composition for remote recording.": "إضافة دعم جهاز التحكم عن بُعد Osmo FrameTap لضبط اتجاه مثبت الكاميرا وتكوين اللقطة بحرية أثناء التسجيل عن بُعد.",
+            "Added mode memory to Smart Gimbal Mode. After restarting the camera, it will stay in the last selected smart gimbal mode.": "إضافة حفظ الوضع في Smart Gimbal Mode، بحيث تحتفظ الكاميرا بآخر وضع ذكي للمثبت بعد إعادة تشغيلها.",
+            "Added zoom to Smart Gimbal Mode. During tracking, push the joystick, or press, double press, or press and hold the button to zoom.": "إضافة التقريب إلى Smart Gimbal Mode. أثناء التتبع، يمكن تحريك عصا التحكم أو الضغط على الزر مرة واحدة أو مرتين أو الضغط عليه مطولًا للتحكم بالتقريب.",
+            "Optimized the interaction experience and image quality in certain scenarios.": "تحسين تجربة الاستخدام وجودة الصورة في بعض حالات التصوير.",
+            "Fixed some known issues.": "إصلاح بعض المشكلات المعروفة.",
+            "1. If the update fails, follow the steps for troubleshooting. a. Restart Osmo Pocket 4 and DJI Mimo. b. Enable Wi-Fi and Bluetooth on the mobile device. c. Connect Osmo Pocket 4 to DJI Mimo and try the update again. Contact DJI Support if the update fails again. 2. Accessory updates: a. Once connected to the camera, the battery handle and fill light will be updated together with the camera firmware. A prompt will appear on the camera screen when the update is complete. Do not remove the accessories until the update completes. b. Connect Osmo FrameTap remote controller to DJI Mimo to update its firmware. The remote controller does not support simultaneous connections to a mobile device and Osmo Pocket 4.": "1. عند فشل التحديث: أعد تشغيل Osmo Pocket 4 وDJI Mimo، ثم فعّل Wi-Fi وBluetooth في الهاتف، ووصل الكاميرا بتطبيق DJI Mimo وأعد محاولة التحديث. تواصل مع دعم DJI إذا تكرر الفشل. 2. تحديث الملحقات: عند توصيل مقبض البطارية وإضاءة التعبئة بالكاميرا، يتم تحديثهما مع برنامج الكاميرا الثابت. يظهر إشعار على الشاشة عند اكتمال التحديث؛ لا تفصل الملحقات قبل اكتماله. لتحديث برنامج جهاز التحكم Osmo FrameTap، وصّله بتطبيق DJI Mimo. لا يدعم جهاز التحكم الاتصال بالهاتف والكاميرا في وقت واحد."
+          }
         },
         {
           "version": "v01.02.07.06",
           "date": "2026-06-30",
           "notes_ar": [
-            "إصلاح بعض المشكلات المعروفة."
+            "إصلاح بعض المشكلات المعروفة.",
+            "1. عند فشل التحديث: أعد تشغيل Osmo Pocket 4 وDJI Mimo، ثم فعّل Wi-Fi وBluetooth في الهاتف، ووصل الكاميرا بتطبيق DJI Mimo وأعد محاولة التحديث. تواصل مع دعم DJI إذا تكرر الفشل. 2. عند استخدام سلسلة DJI Mic، تأكد من تحديث المرسل إلى أحدث إصدار متوافق: DJI Mic Mini 2: v02.03.17.00 أو أحدث؛ DJI Mic 3: v02.00.10.01 أو أحدث؛ DJI Mic Mini: v01.01.00.56 أو أحدث؛ DJI Mic 2: v04.05.01.11 أو أحدث."
           ],
-          "notes_untranslated": [
+          "notes_untranslated": [],
+          "notes_original": [
+            "Fixed some known issues.",
             "1. If the update fails, follow the steps for troubleshooting. a. Restart Osmo Pocket 4 and DJI Mimo. b. Enable Wi-Fi and Bluetooth on the mobile device. c. Connect Osmo Pocket 4 to DJI Mimo and try the update again. Contact DJI Support if the update fails again. 2. When using with DJI Mic series, make sure the transmitter is updated to the latest compatible version: DJI Mic Mini 2 Transmitter: v02.03.17.00 or above DJI Mic 3 Transmitter: v02.00.10.01 or above DJI Mic Mini Transmitter: v01.01.00.56 or above DJI Mic 2 Transmitter: v04.05.01.11 or above"
           ],
-          "source_url": "https://terra-1-g.djicdn.com/6189933d30024fc1b331bffe4fe41837/osmo-pocket-4/RN/20261125/DJI_Osmo_Pocket_4_Release_Notes_en.pdf"
+          "source_url": "https://terra-1-g.djicdn.com/6189933d30024fc1b331bffe4fe41837/osmo-pocket-4/RN/20261125/DJI_Osmo_Pocket_4_Release_Notes_en.pdf",
+          "translation_memory": {
+            "Fixed some known issues.": "إصلاح بعض المشكلات المعروفة.",
+            "1. If the update fails, follow the steps for troubleshooting. a. Restart Osmo Pocket 4 and DJI Mimo. b. Enable Wi-Fi and Bluetooth on the mobile device. c. Connect Osmo Pocket 4 to DJI Mimo and try the update again. Contact DJI Support if the update fails again. 2. When using with DJI Mic series, make sure the transmitter is updated to the latest compatible version: DJI Mic Mini 2 Transmitter: v02.03.17.00 or above DJI Mic 3 Transmitter: v02.00.10.01 or above DJI Mic Mini Transmitter: v01.01.00.56 or above DJI Mic 2 Transmitter: v04.05.01.11 or above": "1. عند فشل التحديث: أعد تشغيل Osmo Pocket 4 وDJI Mimo، ثم فعّل Wi-Fi وBluetooth في الهاتف، ووصل الكاميرا بتطبيق DJI Mimo وأعد محاولة التحديث. تواصل مع دعم DJI إذا تكرر الفشل. 2. عند استخدام سلسلة DJI Mic، تأكد من تحديث المرسل إلى أحدث إصدار متوافق: DJI Mic Mini 2: v02.03.17.00 أو أحدث؛ DJI Mic 3: v02.00.10.01 أو أحدث؛ DJI Mic Mini: v01.01.00.56 أو أحدث؛ DJI Mic 2: v04.05.01.11 أو أحدث."
+          }
         },
         {
           "version": "v01.02.07.05",
           "date": "2026-06-09",
           "notes_ar": [
-            "إصلاح بعض المشكلات المعروفة."
+            "إضافة دعم النقل المباشر إلى أجهزة Huawei. يمكن اختيار المقاطع مباشرةً من شاشة تشغيل الكاميرا ونقلها إلى أجهزة Huawei بضغطة واحدة. تأكد من دعم الهاتف لنظام HarmonyOS 6.1 أو أحدث وتفعيل خيار الجميع (Everyone) في Huawei Share قبل المشاركة للمرة الأولى.",
+            "إضافة دعم ربط مرسل DJI Mic Mini 2 بكاميرا Osmo Pocket 4 لتسجيل الصوت.",
+            "إضافة إمكانية تعيين وظيفة الضغط المطول على عصا التحكم إلى قفل المثبت (Lock Gimbal) أو قفل اتجاه الكاميرا (Lock Camera Direction) من إعدادات النظام. عند اختيار قفل المثبت، يمكن أن يتحرك المثبت مع حركة اليد.",
+            "اضغط مطولًا على زر التقريب لزيادة التقريب بصورة مستمرة.",
+            "تحسين استجابة مثبت الكاميرا في وضع الصور لتتبع أكثر سلاسة، مما يسهل تكوين اللقطة والتقاط اللحظة دون التأثير في ثبات المثبت.",
+            "تحسين جودة الصورة في بعض حالات التصوير.",
+            "إصلاح بعض المشكلات المعروفة.",
+            "1. عند فشل التحديث: أعد تشغيل Osmo Pocket 4 وDJI Mimo، ثم فعّل Wi-Fi وBluetooth في الهاتف، ووصل الكاميرا بتطبيق DJI Mimo وأعد محاولة التحديث. تواصل مع دعم DJI إذا تكرر الفشل. 2. عند استخدام سلسلة DJI Mic، تأكد من تحديث المرسل إلى أحدث إصدار متوافق: DJI Mic Mini 2: v02.03.17.00 أو أحدث؛ DJI Mic 3: v02.00.10.01 أو أحدث؛ DJI Mic Mini: v01.01.00.56 أو أحدث؛ DJI Mic 2: v04.05.01.11 أو أحدث."
           ],
-          "notes_untranslated": [
+          "notes_untranslated": [],
+          "notes_original": [
             "Added support for Direct Transfer to Huawei Devices. You can select footage directly on the camera playback screen and transfer it to Huawei devices with one tap. Ensure the mobile device supports HarmonyOS 6.1 or later, and enable Everyone in Huawei Share before sharing for the first time.",
             "Added support for linking the DJI Mic Mini 2 transmitter to Osmo Pocket 4 for audio recording.",
             "Added support to set the Press & Hold Joystick function to Lock Gimbal or Lock Camera Direction in system settings. When Lock Gimbal is selected, the gimbal can move with your hand.",
             "Press and hold the Zoom Button to continuously zoom in.",
             "Optimized gimbal responsiveness in Photo mode for smoother tracking, making it easier to frame and capture the moment without affecting gimbal stabilization.",
             "Improved image quality in certain scenarios.",
+            "Fixed some known issues.",
             "1. If the update fails, follow the steps for troubleshooting. a. Restart Osmo Pocket 4 and DJI Mimo. b. Enable Wi-Fi and Bluetooth on the mobile device. c. Connect Osmo Pocket 4 to DJI Mimo and try the update again. Contact DJI Support if the update fails again. 2. When using with DJI Mic series, make sure the transmitter is updated to the latest compatible version: DJI Mic Mini 2 Transmitter: v02.03.17.00 or above DJI Mic 3 Transmitter: v02.00.10.01 or above DJI Mic Mini Transmitter: v01.01.00.56 or above DJI Mic 2 Transmitter: v04.05.01.11 or above"
           ],
-          "source_url": "https://terra-1-g.djicdn.com/6189933d30024fc1b331bffe4fe41837/osmo-pocket-4/RN/20261125/DJI_Osmo_Pocket_4_Release_Notes_en.pdf"
+          "source_url": "https://terra-1-g.djicdn.com/6189933d30024fc1b331bffe4fe41837/osmo-pocket-4/RN/20261125/DJI_Osmo_Pocket_4_Release_Notes_en.pdf",
+          "translation_memory": {
+            "Added support for Direct Transfer to Huawei Devices. You can select footage directly on the camera playback screen and transfer it to Huawei devices with one tap. Ensure the mobile device supports HarmonyOS 6.1 or later, and enable Everyone in Huawei Share before sharing for the first time.": "إضافة دعم النقل المباشر إلى أجهزة Huawei. يمكن اختيار المقاطع مباشرةً من شاشة تشغيل الكاميرا ونقلها إلى أجهزة Huawei بضغطة واحدة. تأكد من دعم الهاتف لنظام HarmonyOS 6.1 أو أحدث وتفعيل خيار الجميع (Everyone) في Huawei Share قبل المشاركة للمرة الأولى.",
+            "Added support for linking the DJI Mic Mini 2 transmitter to Osmo Pocket 4 for audio recording.": "إضافة دعم ربط مرسل DJI Mic Mini 2 بكاميرا Osmo Pocket 4 لتسجيل الصوت.",
+            "Added support to set the Press & Hold Joystick function to Lock Gimbal or Lock Camera Direction in system settings. When Lock Gimbal is selected, the gimbal can move with your hand.": "إضافة إمكانية تعيين وظيفة الضغط المطول على عصا التحكم إلى قفل المثبت (Lock Gimbal) أو قفل اتجاه الكاميرا (Lock Camera Direction) من إعدادات النظام. عند اختيار قفل المثبت، يمكن أن يتحرك المثبت مع حركة اليد.",
+            "Press and hold the Zoom Button to continuously zoom in.": "اضغط مطولًا على زر التقريب لزيادة التقريب بصورة مستمرة.",
+            "Optimized gimbal responsiveness in Photo mode for smoother tracking, making it easier to frame and capture the moment without affecting gimbal stabilization.": "تحسين استجابة مثبت الكاميرا في وضع الصور لتتبع أكثر سلاسة، مما يسهل تكوين اللقطة والتقاط اللحظة دون التأثير في ثبات المثبت.",
+            "Improved image quality in certain scenarios.": "تحسين جودة الصورة في بعض حالات التصوير.",
+            "Fixed some known issues.": "إصلاح بعض المشكلات المعروفة.",
+            "1. If the update fails, follow the steps for troubleshooting. a. Restart Osmo Pocket 4 and DJI Mimo. b. Enable Wi-Fi and Bluetooth on the mobile device. c. Connect Osmo Pocket 4 to DJI Mimo and try the update again. Contact DJI Support if the update fails again. 2. When using with DJI Mic series, make sure the transmitter is updated to the latest compatible version: DJI Mic Mini 2 Transmitter: v02.03.17.00 or above DJI Mic 3 Transmitter: v02.00.10.01 or above DJI Mic Mini Transmitter: v01.01.00.56 or above DJI Mic 2 Transmitter: v04.05.01.11 or above": "1. عند فشل التحديث: أعد تشغيل Osmo Pocket 4 وDJI Mimo، ثم فعّل Wi-Fi وBluetooth في الهاتف، ووصل الكاميرا بتطبيق DJI Mimo وأعد محاولة التحديث. تواصل مع دعم DJI إذا تكرر الفشل. 2. عند استخدام سلسلة DJI Mic، تأكد من تحديث المرسل إلى أحدث إصدار متوافق: DJI Mic Mini 2: v02.03.17.00 أو أحدث؛ DJI Mic 3: v02.00.10.01 أو أحدث؛ DJI Mic Mini: v01.01.00.56 أو أحدث؛ DJI Mic 2: v04.05.01.11 أو أحدث."
+          }
         },
         {
           "version": "v01.01.32.02",
           "date": "2026-04-16",
           "notes_ar": [
+            "إضافة دعم التصوير المتتابع إلى وضع SuperPhoto. اضغط زر الغالق أو التسجيل بسرعة عدة مرات لالتقاط اللحظات المهمة بسهولة. بعد التصوير، انتظر حتى يكتمل الحفظ.",
+            "إضافة دعم Live Photos في وضع الصور العادي. عند تفعيله، يمكن التقاط الصور الحية بالكاميرا وتصديرها سريعًا إلى الهاتف عبر DJI Mimo.",
+            "إضافة دعم التحسين التلقائي للصورة في الإضاءة المنخفضة في وضع الفيديو (متاح عند 30 إطارًا في الثانية أو أقل فقط). عند تفعيله، تكتشف الكاميرا الإضاءة المنخفضة تلقائيًا وتنتقل إلى الوضع المناسب لتحسين سطوع الصورة وتقليل التشويش. الميزة مفعّلة افتراضيًا ويمكن تعطيلها من إعدادات التصوير.",
             "تحسين سلاسة التقريب أثناء تسجيل الفيديو.",
             "تحسين جودة الفيديو في المشاهد ذات الإضاءة الخلفية.",
+            "إضافة صفحة ثانية للإعدادات في مركز التحكم. اسحب لأسفل لفتح مركز التحكم، ثم اسحب إلى اليسار لعرض الصفحة الثانية.",
             "تحسين ترتيب الواجهة لتسهيل الاستخدام.",
-            "إصلاح بعض المشكلات المعروفة."
+            "إصلاح بعض المشكلات المعروفة.",
+            "1. عند فشل التحديث: أعد تشغيل Osmo Pocket 4 وDJI Mimo، ثم فعّل Wi-Fi وBluetooth في الهاتف، ووصل الكاميرا بتطبيق DJI Mimo وأعد محاولة التحديث. تواصل مع دعم DJI إذا تكرر الفشل. 2. عند استخدام سلسلة DJI Mic، تأكد من تحديث المرسل إلى أحدث إصدار متوافق: DJI Mic 3: v02.00.10.01 أو أحدث؛ DJI Mic Mini: v01.01.00.56 أو أحدث؛ DJI Mic 2: v04.05.01.11 أو أحدث."
           ],
-          "notes_untranslated": [
+          "notes_untranslated": [],
+          "notes_original": [
             "Added support for burst shooting to SuperPhoto mode. Quickly press the shutter/record button for multiple times for bursting shooting, allowing to capture highlight moments easily. After shooting, wait until saving is complete.",
             "Added support for Live Photos in Standard Photo mode. When enabled, you can capture live photos in the camera and quickly export them to your mobile device using DJI Mimo.",
             "Added support for automatic Low-Light Image Enhancement in Video mode (only available for 30 fps and below). When enabled, the camera will automatically detect low-light environment and switch to low-light mode, helping to improve image brightness and reduce noise. This feature is enabled by default and can be disabled in shooting settings.",
+            "Improved zoom smoothness for more natural zooming effects when recording videos.",
+            "Improved the image quality in Video mode for backlit scenes.",
             "Added a second page settings to the Control Center. Swipe down to open Control Center, then swipe left to view it.",
+            "Optimized the interactive interface layout for improved user experience.",
+            "Fixed some known issues.",
             "1. If the update fails, follow the steps for troubleshooting. a. Restart Osmo Pocket 4 and DJI Mimo. b. Enable Wi-Fi and Bluetooth on the mobile device. c. Connect Osmo Pocket 4 to DJI Mimo and try the update again. Contact DJI Support if the update fails again. 2. When using with DJI Mic series, make sure the transmitter is updated to the latest compatible version: DJI Mic 3 Transmitter: v02.00.10.01 or above DJI Mic Mini Transmitter: v01.01.00.56 or above DJI Mic 2 Transmitter: v04.05.01.11 or above"
           ],
-          "source_url": "https://terra-1-g.djicdn.com/6189933d30024fc1b331bffe4fe41837/osmo-pocket-4/RN/20261125/DJI_Osmo_Pocket_4_Release_Notes_en.pdf"
+          "source_url": "https://terra-1-g.djicdn.com/6189933d30024fc1b331bffe4fe41837/osmo-pocket-4/RN/20261125/DJI_Osmo_Pocket_4_Release_Notes_en.pdf",
+          "translation_memory": {
+            "Added support for burst shooting to SuperPhoto mode. Quickly press the shutter/record button for multiple times for bursting shooting, allowing to capture highlight moments easily. After shooting, wait until saving is complete.": "إضافة دعم التصوير المتتابع إلى وضع SuperPhoto. اضغط زر الغالق أو التسجيل بسرعة عدة مرات لالتقاط اللحظات المهمة بسهولة. بعد التصوير، انتظر حتى يكتمل الحفظ.",
+            "Added support for Live Photos in Standard Photo mode. When enabled, you can capture live photos in the camera and quickly export them to your mobile device using DJI Mimo.": "إضافة دعم Live Photos في وضع الصور العادي. عند تفعيله، يمكن التقاط الصور الحية بالكاميرا وتصديرها سريعًا إلى الهاتف عبر DJI Mimo.",
+            "Added support for automatic Low-Light Image Enhancement in Video mode (only available for 30 fps and below). When enabled, the camera will automatically detect low-light environment and switch to low-light mode, helping to improve image brightness and reduce noise. This feature is enabled by default and can be disabled in shooting settings.": "إضافة دعم التحسين التلقائي للصورة في الإضاءة المنخفضة في وضع الفيديو (متاح عند 30 إطارًا في الثانية أو أقل فقط). عند تفعيله، تكتشف الكاميرا الإضاءة المنخفضة تلقائيًا وتنتقل إلى الوضع المناسب لتحسين سطوع الصورة وتقليل التشويش. الميزة مفعّلة افتراضيًا ويمكن تعطيلها من إعدادات التصوير.",
+            "Improved zoom smoothness for more natural zooming effects when recording videos.": "تحسين سلاسة التقريب أثناء تسجيل الفيديو.",
+            "Improved the image quality in Video mode for backlit scenes.": "تحسين جودة الفيديو في المشاهد ذات الإضاءة الخلفية.",
+            "Added a second page settings to the Control Center. Swipe down to open Control Center, then swipe left to view it.": "إضافة صفحة ثانية للإعدادات في مركز التحكم. اسحب لأسفل لفتح مركز التحكم، ثم اسحب إلى اليسار لعرض الصفحة الثانية.",
+            "Optimized the interactive interface layout for improved user experience.": "تحسين ترتيب الواجهة لتسهيل الاستخدام.",
+            "Fixed some known issues.": "إصلاح بعض المشكلات المعروفة.",
+            "1. If the update fails, follow the steps for troubleshooting. a. Restart Osmo Pocket 4 and DJI Mimo. b. Enable Wi-Fi and Bluetooth on the mobile device. c. Connect Osmo Pocket 4 to DJI Mimo and try the update again. Contact DJI Support if the update fails again. 2. When using with DJI Mic series, make sure the transmitter is updated to the latest compatible version: DJI Mic 3 Transmitter: v02.00.10.01 or above DJI Mic Mini Transmitter: v01.01.00.56 or above DJI Mic 2 Transmitter: v04.05.01.11 or above": "1. عند فشل التحديث: أعد تشغيل Osmo Pocket 4 وDJI Mimo، ثم فعّل Wi-Fi وBluetooth في الهاتف، ووصل الكاميرا بتطبيق DJI Mimo وأعد محاولة التحديث. تواصل مع دعم DJI إذا تكرر الفشل. 2. عند استخدام سلسلة DJI Mic، تأكد من تحديث المرسل إلى أحدث إصدار متوافق: DJI Mic 3: v02.00.10.01 أو أحدث؛ DJI Mic Mini: v01.01.00.56 أو أحدث؛ DJI Mic 2: v04.05.01.11 أو أحدث."
+          }
         }
       ],
       "latest_detected_at": null
