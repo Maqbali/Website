@@ -7,8 +7,8 @@
       "category": "Drone · Sub-250g",
       "official_url": "https://www.dji.com/nl/downloads/products/mini-5-pro",
       "status": "ok",
-      "last_attempt_at": "2026-12-06T07:38:46Z",
-      "last_success_at": "2026-12-06T07:38:46Z",
+      "last_attempt_at": "2026-12-06T20:35:07Z",
+      "last_success_at": "2026-12-06T20:35:07Z",
       "releases": [
         {
           "version": "v01.00.0900",
@@ -187,8 +187,8 @@
       "category": "كاميرا تصوير محمولة",
       "official_url": "https://www.dji.com/osmo-pocket-4/downloads",
       "status": "ok",
-      "last_attempt_at": "2026-12-06T07:38:46Z",
-      "last_success_at": "2026-12-06T07:38:46Z",
+      "last_attempt_at": "2026-12-06T20:35:07Z",
+      "last_success_at": "2026-12-06T20:35:07Z",
       "releases": [
         {
           "version": "v01.05.01.31",
